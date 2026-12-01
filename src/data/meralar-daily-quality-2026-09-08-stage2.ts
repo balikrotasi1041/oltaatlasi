@@ -30,17 +30,22 @@ export const applyDailyQuality20260908Stage2=(routeMap:Map<string,EnrichedMera>)
     url:"https://www.anadoluosb.org.tr/7-geneksel-sportif-sazan-baligi-yakalama-yarismasi/",
     note:"Anadolu OSB Yağmursuyu Göletinde ASOF ile sportif sazan avı yarışması düzenlendiğini; göletin amatör/sportif olta kullanımını rota düzeyinde açıkça doğrular. Etkinlik kaydı sürekli ve sınırsız serbestlik anlamına gelmez."
   };
-  const currentSpecies:ResearchSource={
+  const historicalSpecies:ResearchSource={
     label:"ASOF - Anadolu OSB Yağmursuyu Göleti 9. Sportif Sazan Yarışması",
     url:"https://www.asofed.org.tr/haberler/28-asof-aosb-yagmursuyu-goleti-9-sportif-sazan-baligi-yakalama-yarismasi.html",
     note:"28 Eylül 2025 yarışmasında 12 sazan ve 159 havuz balığı yakalandığını, Ankara İl Tarım ve Orman Müdürlüğü gözlemcilerinin etkinlikte bulunduğunu rota özelinde bildirir."
+  };
+  const currentSpecies:ResearchSource={
+    label:"ASOF - Anadolu OSB Yağmursuyu Göleti 10. Sportif Sazan Yarışması",
+    url:"https://www.asofed.org.tr/haberler/43-asof-aosb-yagmursuyu-goleti-10-sportif-sazan-baligi-yakalama-yarismasi-yapildi.html",
+    note:"ASOF, 13 Eylül 2026 yarışmasında 7 sazan ve 351 havuz balığı yakalandığını ve gölete 5.000 sazan yavrusu bırakıldığını bildirdi. Yakalama ve salım ayrı kayıtlardır; stok tahmini, günlük av garantisi veya etkinlik dışı izin değildir."
   };
   const municipalSupport:ResearchSource={
     label:"Ankara Büyükşehir Belediyesi - Anadolu OSB sportif sazan etkinliği",
     url:"https://www.ankara.bel.tr/tr/haberler/300-bisikletci-kale-de-dalgalanan-bayragi-anadolu-osb-ye-tasidi-14827",
     note:"Anadolu OSB Göletinde ASOF hakemliğinde Sportif Sazan Balığı Yakalama Yarışması yapıldığını belediye kaydıyla bağımsız olarak destekler."
   };
-  const sources=[...new Map([...(previous.sources||[]),officialIdentity,officialPond,officialFishing,currentSpecies,municipalSupport,teblig].filter((s)=>s?.url).map((s)=>[s.url,s])).values()];
+  const sources=[...new Map([...(previous.sources||[]),officialIdentity,officialPond,officialFishing,historicalSpecies,currentSpecies,municipalSupport,teblig].filter((s)=>s?.url).map((s)=>[s.url,s])).values()];
   const risk="Gölet organize sanayi bölgesi sınırları içindedir; etkinlik günündeki kontrollü erişim sürekli kamusal giriş hakkı anlamına gelmez. OSB güvenlik/işletme kuralları, etkinlik dışı erişim, özel/teknik alan sınırları ve saha tabelaları hareket günü ayrıca doğrulanmalıdır.";
 
   routeMap.set(slug,{
@@ -57,13 +62,13 @@ export const applyDailyQuality20260908Stage2=(routeMap:Map<string,EnrichedMera>)
       "Bu seviye OSB içindeki gölete her gün ve her noktadan girilebildiği anlamına gelmez. Organize sanayi bölgesi güvenlik ve işletme kuralları, etkinlik dışı erişim koşulları, 6/2 Tebliğ ve sahadaki güncel tabelalar hareket günü birlikte kontrol edilmelidir."
     ],
     verification:`2026-09-08 Stage 2 çok kaynaklı araştırma tamamlandı; Güven C. ${risk}`,
-    updatedAt:"2026-09-08",
+    updatedAt:"2026-12-02",
     researchedAt:"2026-09-08",
     researchStatus:"2026-09-08 Stage 2 rota özelinde çok kaynaklı araştırma tamamlandı.",
-    researchSummary:`Anadolu OSB'nin Malıköy/Sincan/Ankara kimliği ve doğal gölet bilgisi kurumun kendi kaydıyla; sportif olta kullanımı OSB ve Ankara Büyükşehir Belediyesi kayıtlarıyla; sazan ve havuz balığı varlığı 2025 ASOF yarışma sonucu ile çaprazlandı. ${risk}`,
+    researchSummary:`Anadolu OSB'nin Malıköy/Sincan/Ankara kimliği ve doğal gölet bilgisi kurumun kendi kaydıyla; sportif olta kullanımı OSB ve Ankara Büyükşehir Belediyesi kayıtlarıyla; sazan ve havuz balığına ilişkin rota-özel gözlemler ASOF’un 2025 ve 2026 yarışma kayıtlarında yer alıyor. 2026 kaydı ayrıca 5.000 sazan yavrusunun salındığını bildiriyor. ${risk}`,
     fishEvidence:[
-      {name:"Sazan",evidenceLevel:"Güçlü · rota özelinde güncel yakalama kaydı",sourceLabel:"ASOF - Anadolu OSB Yağmursuyu Göleti 9. Sportif Sazan Yarışması",sourceUrl:currentSpecies.url,note:"28 Eylül 2025 yarışmasında rota özelinde sazan yakalandığı kayıtlıdır; tek etkinlik günlük av başarısı garantisi değildir.",recordCount:12,distanceKm:null},
-      {name:"Havuz Balığı",evidenceLevel:"Güçlü · rota özelinde güncel yakalama kaydı",sourceLabel:"ASOF - Anadolu OSB Yağmursuyu Göleti 9. Sportif Sazan Yarışması",sourceUrl:currentSpecies.url,note:"28 Eylül 2025 yarışmasında 159 havuz balığı kaydedilmiştir; istilacı türlere ilişkin güncel mevzuat ve alıkoyma kuralları ayrıca uygulanır.",recordCount:159,distanceKm:null}
+      {name:"Sazan",evidenceLevel:"Güçlü · rota özelinde güncel yakalama kaydı",sourceLabel:currentSpecies.label,sourceUrl:currentSpecies.url,note:"13 Eylül 2026 yarışmasında 7 sazan yakalandı. 5.000 sazan yavrusunun gölete bırakılması ayrı bir balıklandırma kaydıdır; av garantisi değildir.",recordCount:7,distanceKm:null},
+      {name:"Havuz Balığı",evidenceLevel:"Güçlü · rota özelinde güncel yakalama kaydı",sourceLabel:currentSpecies.label,sourceUrl:currentSpecies.url,note:"ASOF, 13 Eylül 2026 yarışmasında 351 havuz balığı yakalandığını bildirir. Bu sayı yalnız o etkinliğe aittir.",recordCount:351,distanceKm:null}
     ],
     accessEvidence:[
       ...(previous.accessEvidence||[]),
@@ -79,7 +84,7 @@ export const applyDailyQuality20260908Stage2=(routeMap:Map<string,EnrichedMera>)
       identity:{level:"strong",label:"Kurum kaynağıyla rota ve ilçe kimliği",note:"Anadolu OSB'nin Malıköy/Sincan/Ankara adresi ve doğal göleti kurumun kendi sayfasında doğrulanır."},
       legal:{level:"partial",label:"Genel mevzuat + kontrollü kullanım bağlamı",note:"6/2 Tebliğ geçerlidir; OSB içi etkinlik kayıtları sürekli ve sınırsız kamusal av izni değildir. İşletme/güvenlik kuralları ayrıca uygulanır."},
       access:{level:"partial",label:"Rekreasyon ve etkinlik erişimi belgeli",note:"OSB ve belediye kayıtları gölette sportif olta etkinliği yapıldığını doğrular; etkinlik dışı mikro giriş ve park noktası saha teyitli değildir."},
-      species:{level:"strong",label:"2025 rota özelinde yakalama kaydı",note:"ASOF kaydında aynı gölette 12 sazan ve 159 havuz balığı yakalanmıştır; bu veri av garantisi değildir."},
+      species:{level:"strong",label:"2026 rota özelinde yakalama ve balıklandırma kaydı",note:"ASOF, aynı gölette 7 sazan ve 351 havuz balığı yakalandığını ve ayrıca 5.000 sazan yavrusu bırakıldığını bildirdi; bunlar güncel stok ölçümü veya av garantisi değildir."},
       field:{level:"unverified",label:"Saha doğrulaması yok",note:"OSB güvenlik uygulaması, bariyer, giriş izni, kıyı zemini ve güncel tabela hareket günü yeniden kontrol edilmelidir."},
       reviewedAt:"2026-09-08"
     }
