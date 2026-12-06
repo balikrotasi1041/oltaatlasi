@@ -1,0 +1,178 @@
+{
+  "program": "istanbul-radius-quality-v2",
+  "date": "2026-12-06",
+  "timezone": "Europe/Istanbul",
+  "baselineFile": ".github/automation-state/olta-growth-baseline-2026-12-06.json",
+  "baselineMainSha": "b566cf4a1a215919db32a9d9fe80566dde6d5287",
+  "startingLiveSha": "b566cf4a1a215919db32a9d9fe80566dde6d5287",
+  "scopePhase": "Türkiye",
+  "searchRadiusKm": 250,
+  "istanbulExhaustedEvidence": "Önceki 250 km tarama kapsamı korunuyor. İstanbul’da Arnavutköy ve Silivri kıyılarında henüz yayımlanmamış iki aday yeniden doğrulandı. İstanbul taraması açık.",
+  "indexReleaseCap": 2,
+  "newRouteSlugs": [
+    "istanbul-arnavutkoy-karaburun-ondeniz-dogu-kiyisi",
+    "istanbul-silivri-selimpasa-duruman-acik-kiyi"
+  ],
+  "promotionSlugs": [
+    "ankara-500km-istanbul-sakligol",
+    "ankara-500km-sakarya-akgol",
+    "ankara-500km-balikesir-manyas-kusgolu"
+  ],
+  "indexReleaseSlugs": [
+    "istanbul-arnavutkoy-karaburun-ondeniz-dogu-kiyisi",
+    "istanbul-silivri-selimpasa-duruman-acik-kiyi"
+  ],
+  "maintenanceOnlySlugs": [],
+  "eligibleReviewedSlugs": [
+    "ankara-500km-istanbul-sakligol",
+    "ankara-500km-sakarya-akgol",
+    "ankara-500km-balikesir-manyas-kusgolu"
+  ],
+  "candidateQueue": ".github/automation-state/olta-avlak-candidates-2026-12-06.json",
+  "catchup": {
+    "newPagesOutstandingAtStart": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2
+    },
+    "dailyTargetSlugs": [
+      "istanbul-arnavutkoy-karaburun-ondeniz-dogu-kiyisi",
+      "istanbul-silivri-selimpasa-duruman-acik-kiyi"
+    ],
+    "plannedCatchup": [],
+    "completedCatchup": [],
+    "newPagesOutstandingAfterPublication": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2
+    },
+    "reason": "28 Kasım ve 30 Kasım–5 Aralık tarihlerinde doğrulanmış yeni sayfa teslimi bulunmadı. 1 Aralık adayları canlıya çıkmadı. 6 Aralık yayınları yalnız bugünün teslimidir."
+  },
+  "decisions": [
+    {
+      "slug": "istanbul-arnavutkoy-karaburun-ondeniz-dogu-kiyisi",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 44.043,
+      "identityAndSpecies": "Öndeniz Doğu, Karaburun balıkçı barınağının Yeniköy yönündeki açık kumluk kıyısında yer alır. İstanbul İl Yüzme Suyu Komisyonu Öndeniz Doğu tarafını Arka Deniz'den ayrı listeler. Buradaki yaklaşım kamusal kumsal üzerinden ve barınak dışındadır. 19 Mayıs 2018 avına ilişkin birinci el paylaşım, limanın sağındaki sahilden bir trakonya yan avını kaydeder. Buradaki sağ tarifi, karadan denize bakış ve plaj haritasıyla birlikte doğu kıyısı olarak yorumlandı. Kesin atış noktası ile güncel av verimi bilinmiyor. Sayfa, zehirli dikeni bulunan bu balığı hedef olarak önermez.",
+      "access": "Karaburun Limanı durağı yakınından kamusal sahil güzergâhını takip edin. Pin kıyı yaklaşımını gösterir. Barınak, çalışma sahası ve çevrili kıyılara girmeyin.",
+      "law": "Madde 16/5 ve yürürlükteki değişiklikler incelendi. Rota 16 Kasım–31 Mart dönemindeki açık kıyıyla sınırlıdır.",
+      "sources": [
+        "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=2134",
+        "https://www.mavibayrak.org.tr/images/plaj/493109361Karaburun%20Plaj%C4%B1%20Haritas%C4%B1.png",
+        "https://www.aa.com.tr/tr/gundem/istanbulda-95-nokta-yuzme-alani-olarak-belirlendi/3952780",
+        "https://istanbul.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=0069152d-9984-4dd2-a999-f06cd66392fc&TermSetId=013f24a8-4f3b-4247-8a02-33d0fbf2782a&TermStoreId=368e785b-af33-487d-a98d-c11d5495130b&UrlSuffix=1313",
+        "https://www.arnavutkoy.bel.tr/haberler/1524/arnavutkoyuen-mavi-bayrakli-karaburun-sahili-istanbulun-yeni-gozdesi",
+        "https://www.rotasenin.com/karaburun-plaji-arnavutkoy",
+        "https://www.baliksevdam.com/konu/istanbul-karaburun-hk.20839/page-3",
+        "https://www.arnavutkoy.gov.tr/5442-sayili-il-idaresi-kanunu-geregince-30-31-temmuz-2026-persembe-ve-cuma-gunleri-denize-girmek-yasaklanmistir",
+        "https://www.iett.istanbul/RouteStation/RouteDetail?hkod=336K&routename=YEN%C4%B0K%C3%96Y+%2F+KARABURUN+-+MESC%C4%B0D%C4%B0+SELAM",
+        "https://cdniys.tarimorman.gov.tr/api/File/GetGaleriFile/425/DosyaGaleri/1010/114.pdf#page=78",
+        "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241",
+        "https://sanliurfa.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=572",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    },
+    {
+      "slug": "istanbul-silivri-selimpasa-duruman-acik-kiyi",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 50.368,
+      "identityAndSpecies": "Bu sayfa Selimpaşa Duruman'ın Halaskargazi Caddesi ile açık Marmara arasında kalan kumluk kesimini kapsar. Belediye sahil bandındaki kamu merdivenlerini belgeler. İl Yüzme Suyu Komisyonu Duruman'ı Başkent Sitesi önü ve diğer Silivri sahillerinden ayrı tanımlar. Duruman mevkiini adlandıran tarihli birinci el rapor, kıyıdan boru kurduyla mırmır avını kaydeder. Raporda güncel stok veya yıl boyu av verimi ölçülmemiştir. Raporun Eylül tarihli olması, kumsalda o ay avlanma izni vermez. Bu rehber yüzme dönemi dışında ve kuru kıyıdan erişimle sınırlıdır.",
+      "access": "Halaskargazi Caddesi kamusal sahil bandını kullanın. Pin yaya yaklaşımını gösterir. Kumsala açık kamu merdivenlerinden inin ve deniz koşullarını kuru zeminden değerlendirin.",
+      "law": "Madde 16/5 incelendi. Rota yalnız 16 Kasım–31 Mart ve geçici engel bulunmayan kıyı koşullarıyla sınırlandı.",
+      "sources": [
+        "https://www.silivri.bel.tr/haber/selimpasa-halaskargazi-caddesi-sahil-bandi-nda-duzenleme-calismalari-gerceklestirildi/2217",
+        "https://www.aa.com.tr/tr/gundem/istanbulda-95-nokta-yuzme-alani-olarak-belirlendi/3952780",
+        "https://webdosya.csb.gov.tr/db/ced/icerikler/turk-ye-cevre-sorunlar--ve-oncel-kler-_2023_yayina-hazir-hal--20250915105505.pdf#page=140",
+        "https://www.baliksevdam.com/konu/tekirdag-marmara-ereglisi-yeniciftlik-sultankoy-silivri-balik-durumu.4216/page-97",
+        "https://www.openstreetmap.org/node/2380242400",
+        "https://www.openstreetmap.org/way/662233971",
+        "https://yalova.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=513",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    },
+    {
+      "slug": "ankara-500km-istanbul-sakligol",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 52.9,
+      "identityAndSpecies": "Şile Karamandere'deki Saklıgöl, resmî 2024 balıklandırma duyurusunda adıyla geçen ayrı bir yapay göldür. İstanbul İl Tarım bu suya sazan yavrusu bırakıldığını kaydeder; salım yetişkin stok veya av verimi kanıtı değildir.",
+      "access": "Göl çevresinde ziyaret ve işletme kullanımı belgeli. Güncel saha rehberi kıyıdan balık tutmanın yasak olduğunu bildiriyor. Açık bir kamusal olta kıyısı doğrulanmadı.",
+      "law": "6/2 ana tebliği ile 2025/12 ve 2026/26 değişiklikleri geçerlidir. Saklıgöl'ün sulama yapısı, orman ve işletme sınırlarına özgü güncel olta statüsü ayrıca teyit edilmelidir; balıklandırma bu izni vermez.",
+      "sources": [
+        "https://istanbul.tarimorman.gov.tr/Sayfalar/GormeEngellilerDetay.aspx?Liste=Haber&OgeId=2734",
+        "https://www.rotasenin.com/sile-sakligol",
+        "https://silesbl.meb.k12.tr/icerikler/sakligolgezisi_15904388.html",
+        "https://blacksea-cbc.net/wp-content/uploads/2021/11/BSB79_ECOTOUR-NET_-_New-Discovery-Routes-in-Sile-Turkey_EN_TR.pdf",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    },
+    {
+      "slug": "ankara-500km-sakarya-akgol",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 123.05,
+      "identityAndSpecies": "Söğütlü Akgöl, resmî çevre raporundaki Küçük Akgöl'dür; Ferizli'deki Büyük Akgöl'den ayrıdır. Sakarya Üniversitesi bağlantılı 2017–2018 doğrudan örneklemesi gölde turna, tatlısu levreği ve kızılkanat kaydetti.",
+      "access": "DKMP Küçük Akgöl'de olta balıkçılığı yapıldığını kaydediyor. Doğal sit ve mahalli sulak alanda oltaya açık kıyının sınırı ve güncel yerel şartlar teyit edilmedi.",
+      "law": "6/2 ana tebliği ve değişiklikleri uygulanır. Resmî çevre raporu Küçük Akgöl çevresini doğal sit, DKMP kaydı mahalli öneme haiz sulak alan olarak listeler. Güncel koruma planı ve avlanabilir kıyı sınırı çözülmeden indeks salımı yapılmaz.",
+      "sources": [
+        "https://dergipark.org.tr/tr/pub/biodicon/article/1366147",
+        "https://webdosya.csb.gov.tr/db/ced/icerikler/sakarya-ilcdr-2023-1-20240614095821.pdf",
+        "https://bolge1.tarimorman.gov.tr/Menu/48/Sulak-Alanlar",
+        "https://okuldisiogrenme.eba.gov.tr/mekan-detay/kucuk-akgol-piknik-ve-mesire-alani-826",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    },
+    {
+      "slug": "ankara-500km-balikesir-manyas-kusgolu",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 125.27,
+      "identityAndSpecies": "Manyas Kuşgölü, Manyas Baraj Gölü'nden ayrı doğal göldür. DKMP'nin Manyas Kuş Gölü sulak alan profilinde sazan, turna ve yayın balığı bu göle özgü türler olarak listelenmiştir.",
+      "access": "Kuşcenneti Milli Parkı, Ramsar alanı ve tarihsel ticari istihsal kiralaması nedeniyle belirli kamusal amatör olta kıyısının bugünkü durumu doğrulanmadı; ziyaretçi girişinden av izni çıkarılmamalıdır.",
+      "law": "6/2 ana tebliği ve değişiklikleri ile korunan alanın özel kararları birlikte geçerlidir. Balıkesir İl Tarımın 2022 ticari istihsal şartnamesi, Milli Park mutlak koruma bölgesini avcılık dışında bırakır. Güncel kira sınırı ve İl Müdürlüğünce belirlenmiş amatör kıyı teyit edilmedi.",
+      "sources": [
+        "https://www.tarimorman.gov.tr/DKMP/Belgeler/Peyzaj%20E-Kitap/3-%20ramsar%20alanlar_%C4%B0%C3%87%20SAYFALAR.pdf",
+        "https://ekotaban.tarimorman.gov.tr/alan/53",
+        "https://balikesir.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=075cccc3-fd28-45a8-9773-886e80955497&TermSetId=84520646-651b-43db-b791-d9fdc230a613&TermStoreId=368e785b-af33-487d-a98d-c11d5495130b&UrlSuffix=277",
+        "https://balikesir.tarimorman.gov.tr/Lists/Duyuru/Attachments/269/2%2BTeknik%2BSartname%2BTaslagi_Ek-1.pdf",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    }
+  ],
+  "publication": {
+    "verified": false,
+    "productionStatus": "pending",
+    "newRoutesPublished": 0,
+    "actualConfidencePromotions": 0,
+    "existingRoutesReleased": 0,
+    "indexReleases": 0,
+    "pages": []
+  }
+}
