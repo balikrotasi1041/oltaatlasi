@@ -167,12 +167,69 @@
     }
   ],
   "publication": {
-    "verified": false,
-    "productionStatus": "pending",
-    "newRoutesPublished": 0,
-    "actualConfidencePromotions": 0,
+    "verified": true,
+    "productionStatus": "success",
+    "newRoutesPublished": 2,
+    "actualConfidencePromotions": 3,
     "existingRoutesReleased": 0,
-    "indexReleases": 0,
-    "pages": []
+    "indexReleases": 2,
+    "mergedMainSha": "16f1cb3ebd7e05f7bd62bf2b855ccb97d5408ec4",
+    "liveSha": "16f1cb3ebd7e05f7bd62bf2b855ccb97d5408ec4",
+    "pr": "https://github.com/balikrotasi1041/oltaatlasi/pull/237",
+    "ciRunId": 47652772619,
+    "productionRunId": 47652909121,
+    "verifiedAt": "2026-12-06T16:07:25+03:00",
+    "pages": [
+      {
+        "slug": "istanbul-arnavutkoy-karaburun-ondeniz-dogu-kiyisi",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/istanbul-arnavutkoy-karaburun-ondeniz-dogu-kiyisi/",
+        "inSitemap": true,
+        "liveSha": "16f1cb3ebd7e05f7bd62bf2b855ccb97d5408ec4",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "istanbul-silivri-selimpasa-duruman-acik-kiyi",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/istanbul-silivri-selimpasa-duruman-acik-kiyi/",
+        "inSitemap": true,
+        "liveSha": "16f1cb3ebd7e05f7bd62bf2b855ccb97d5408ec4",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "ankara-500km-istanbul-sakligol",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-istanbul-sakligol/",
+        "inSitemap": false,
+        "liveSha": "16f1cb3ebd7e05f7bd62bf2b855ccb97d5408ec4",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-sakarya-akgol",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-sakarya-akgol/",
+        "inSitemap": false,
+        "liveSha": "16f1cb3ebd7e05f7bd62bf2b855ccb97d5408ec4",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-balikesir-manyas-kusgolu",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-balikesir-manyas-kusgolu/",
+        "inSitemap": false,
+        "liveSha": "16f1cb3ebd7e05f7bd62bf2b855ccb97d5408ec4",
+        "qualityGrade": "C"
+      }
+    ]
   }
 }
