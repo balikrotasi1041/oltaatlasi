@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-06",
+  "center": {
+    "lat": 41.0082,
+    "lng": 28.9784
+  },
+  "previousRadiusKm": 250,
+  "currentRadiusKm": 250,
+  "dailyNewResearchRadiusKm": 50.368,
+  "phase": "Türkiye",
+  "coverage": "İstanbul’un Arnavutköy Karadeniz ve Silivri Marmara kıyılarında önceki koşumdan kalan iki aday güncel kayıtlara karşı yeniden incelendi. İl içi su adayları ve yakın Marmara seçenekleri için açık araştırma notu özel kayıtta korunur. Katalogda ad, slug, koordinat ve su kimliği karşılaştırıldı.",
+  "newRouteQueue": [
+    {
+      "slug": "istanbul-arnavutkoy-karaburun-ondeniz-dogu-kiyisi",
+      "name": "Karaburun Öndeniz Doğu Kıyısı",
+      "distanceKmFromIstanbulCenter": 44.043,
+      "grade": "C+",
+      "plannedIndexing": "index",
+      "decision": "pending_production",
+      "sources": [
+        "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=2134",
+        "https://www.mavibayrak.org.tr/images/plaj/493109361Karaburun%20Plaj%C4%B1%20Haritas%C4%B1.png",
+        "https://www.aa.com.tr/tr/gundem/istanbulda-95-nokta-yuzme-alani-olarak-belirlendi/3952780",
+        "https://istanbul.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=0069152d-9984-4dd2-a999-f06cd66392fc&TermSetId=013f24a8-4f3b-4247-8a02-33d0fbf2782a&TermStoreId=368e785b-af33-487d-a98d-c11d5495130b&UrlSuffix=1313",
+        "https://www.arnavutkoy.bel.tr/haberler/1524/arnavutkoyuen-mavi-bayrakli-karaburun-sahili-istanbulun-yeni-gozdesi",
+        "https://www.rotasenin.com/karaburun-plaji-arnavutkoy",
+        "https://www.baliksevdam.com/konu/istanbul-karaburun-hk.20839/page-3",
+        "https://www.arnavutkoy.gov.tr/5442-sayili-il-idaresi-kanunu-geregince-30-31-temmuz-2026-persembe-ve-cuma-gunleri-denize-girmek-yasaklanmistir",
+        "https://www.iett.istanbul/RouteStation/RouteDetail?hkod=336K&routename=YEN%C4%B0K%C3%96Y+%2F+KARABURUN+-+MESC%C4%B0D%C4%B0+SELAM",
+        "https://cdniys.tarimorman.gov.tr/api/File/GetGaleriFile/425/DosyaGaleri/1010/114.pdf#page=78",
+        "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241",
+        "https://sanliurfa.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=572",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ],
+      "liveVerified": false
+    },
+    {
+      "slug": "istanbul-silivri-selimpasa-duruman-acik-kiyi",
+      "name": "Selimpaşa Duruman Açık Kıyısı",
+      "distanceKmFromIstanbulCenter": 50.368,
+      "grade": "C+",
+      "plannedIndexing": "index",
+      "decision": "pending_production",
+      "sources": [
+        "https://www.silivri.bel.tr/haber/selimpasa-halaskargazi-caddesi-sahil-bandi-nda-duzenleme-calismalari-gerceklestirildi/2217",
+        "https://www.aa.com.tr/tr/gundem/istanbulda-95-nokta-yuzme-alani-olarak-belirlendi/3952780",
+        "https://webdosya.csb.gov.tr/db/ced/icerikler/turk-ye-cevre-sorunlar--ve-oncel-kler-_2023_yayina-hazir-hal--20250915105505.pdf#page=140",
+        "https://www.baliksevdam.com/konu/tekirdag-marmara-ereglisi-yeniciftlik-sultankoy-silivri-balik-durumu.4216/page-97",
+        "https://www.openstreetmap.org/node/2380242400",
+        "https://www.openstreetmap.org/way/662233971",
+        "https://yalova.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=513",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ],
+      "liveVerified": false
+    }
+  ],
+  "promotionQueue": [
+    {
+      "slug": "ankara-500km-istanbul-sakligol",
+      "before": "D",
+      "after": "C",
+      "indexing": "hold",
+      "decision": "promotion_pending_production",
+      "sources": [
+        "https://istanbul.tarimorman.gov.tr/Sayfalar/GormeEngellilerDetay.aspx?Liste=Haber&OgeId=2734",
+        "https://www.rotasenin.com/sile-sakligol",
+        "https://silesbl.meb.k12.tr/icerikler/sakligolgezisi_15904388.html",
+        "https://blacksea-cbc.net/wp-content/uploads/2021/11/BSB79_ECOTOUR-NET_-_New-Discovery-Routes-in-Sile-Turkey_EN_TR.pdf",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ],
+      "liveVerified": false
+    },
+    {
+      "slug": "ankara-500km-sakarya-akgol",
+      "before": "D",
+      "after": "C",
+      "indexing": "hold",
+      "decision": "promotion_pending_production",
+      "sources": [
+        "https://dergipark.org.tr/tr/pub/biodicon/article/1366147",
+        "https://webdosya.csb.gov.tr/db/ced/icerikler/sakarya-ilcdr-2023-1-20240614095821.pdf",
+        "https://bolge1.tarimorman.gov.tr/Menu/48/Sulak-Alanlar",
+        "https://okuldisiogrenme.eba.gov.tr/mekan-detay/kucuk-akgol-piknik-ve-mesire-alani-826",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ],
+      "liveVerified": false
+    },
+    {
+      "slug": "ankara-500km-balikesir-manyas-kusgolu",
+      "before": "D",
+      "after": "C",
+      "indexing": "hold",
+      "decision": "promotion_pending_production",
+      "sources": [
+        "https://www.tarimorman.gov.tr/DKMP/Belgeler/Peyzaj%20E-Kitap/3-%20ramsar%20alanlar_%C4%B0%C3%87%20SAYFALAR.pdf",
+        "https://ekotaban.tarimorman.gov.tr/alan/53",
+        "https://balikesir.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=075cccc3-fd28-45a8-9773-886e80955497&TermSetId=84520646-651b-43db-b791-d9fdc230a613&TermStoreId=368e785b-af33-487d-a98d-c11d5495130b&UrlSuffix=277",
+        "https://balikesir.tarimorman.gov.tr/Lists/Duyuru/Attachments/269/2%2BTeknik%2BSartname%2BTaslagi_Ek-1.pdf",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ],
+      "liveVerified": false
+    }
+  ],
+  "indexReleaseQueue": {
+    "previouslyVerifiedHeldSlugs": [
+      "sakarya-kaynarca-kulakli-goleti",
+      "istanbul-sariyer-buyukdere-fener-yakini-acik-kiyi",
+      "istanbul-buyukcekmece-sinanoba-marina24-onu-park-kiyisi",
+      "istanbul-silivri-semizkumlar-acik-kiyi",
+      "istanbul-silivri-gumusyaka-acik-kiyi",
+      "edirne-merkez-tayakadin-koyu-goleti"
+    ],
+    "status": "Pazar kotasının iki yeri yeni C+ avlaklara ayrıldı. Önceden doğrulanmış altı HOLD avlak sonraki kota incelemesini bekliyor."
+  },
+  "publication": {
+    "verified": false,
+    "productionStatus": "pending",
+    "newRoutesPublished": 0,
+    "actualConfidencePromotions": 0,
+    "existingRoutesReleased": 0,
+    "indexReleases": 0,
+    "pages": []
+  }
+}
