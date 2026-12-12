@@ -28,8 +28,8 @@
         "https://sanliurfa.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=572",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "decision": "pending_production",
-      "liveVerified": false
+      "decision": "live_index",
+      "liveVerified": true
     },
     {
       "slug": "cankiri-yaprakli-hazim-dagli-goleti",
@@ -48,8 +48,8 @@
         "https://sanliurfa.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=572",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "decision": "pending_production",
-      "liveVerified": false
+      "decision": "live_index",
+      "liveVerified": true
     }
   ],
   "promotionQueue": [
@@ -58,7 +58,7 @@
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_pending_production",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://ekotaban.tarimorman.gov.tr/alan/372",
         "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4-1.pdf",
@@ -66,14 +66,14 @@
         "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "liveVerified": false
+      "liveVerified": true
     },
     {
       "slug": "ankara-500km-amasya-borabay-golu",
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_pending_production",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://ekotaban.tarimorman.gov.tr/tr/Harita/Alan?id=241",
         "https://www.kulturportali.gov.tr/turkiye/amasya/turizmaktiviteleri/sportif-olta-balikciligi-boraboy-golu",
@@ -81,21 +81,21 @@
         "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "liveVerified": false
+      "liveVerified": true
     },
     {
       "slug": "ulusal-trabzon-sera-golu",
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_pending_production",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://ekotaban.tarimorman.gov.tr/alan/358",
         "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
         "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "liveVerified": false
+      "liveVerified": true
     }
   ],
   "indexReleaseQueue": {
@@ -107,15 +107,72 @@
       "istanbul-silivri-gumusyaka-acik-kiyi",
       "edirne-merkez-tayakadin-koyu-goleti"
     ],
-    "status": "Cumartesi 2/2 planlanan yeni sayfa; eski HOLD kayıtları bekliyor."
+    "status": "Cumartesi 2/2 yeni avlak canlı doğrulandı. Eski HOLD sırası açık."
   },
   "publication": {
-    "verified": false,
-    "productionStatus": "pending",
-    "newRoutesPublished": 0,
-    "actualConfidencePromotions": 0,
+    "verified": true,
+    "productionStatus": "success",
+    "newRoutesPublished": 2,
+    "actualConfidencePromotions": 3,
     "existingRoutesReleased": 0,
-    "indexReleases": 0,
-    "pages": []
+    "indexReleases": 2,
+    "mergedMainSha": "890aa9bcebf8c52e71f3c2fd7fcb55feb40d04e6",
+    "liveSha": "890aa9bcebf8c52e71f3c2fd7fcb55feb40d04e6",
+    "pr": "https://github.com/balikrotasi1041/oltaatlasi/pull/239",
+    "ciRunId": 48985133722,
+    "productionRunId": 48985303133,
+    "verifiedAt": "2026-12-12T17:27:29+03:00",
+    "pages": [
+      {
+        "slug": "eskisehir-mihaliccik-omerkoy-goleti",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/eskisehir-mihaliccik-omerkoy-goleti/",
+        "inSitemap": true,
+        "liveSha": "890aa9bcebf8c52e71f3c2fd7fcb55feb40d04e6",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "cankiri-yaprakli-hazim-dagli-goleti",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/cankiri-yaprakli-hazim-dagli-goleti/",
+        "inSitemap": true,
+        "liveSha": "890aa9bcebf8c52e71f3c2fd7fcb55feb40d04e6",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "ankara-500km-bolu-sunnet-golu",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-bolu-sunnet-golu/",
+        "inSitemap": false,
+        "liveSha": "890aa9bcebf8c52e71f3c2fd7fcb55feb40d04e6",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-amasya-borabay-golu",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-amasya-borabay-golu/",
+        "inSitemap": false,
+        "liveSha": "890aa9bcebf8c52e71f3c2fd7fcb55feb40d04e6",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ulusal-trabzon-sera-golu",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ulusal-trabzon-sera-golu/",
+        "inSitemap": false,
+        "liveSha": "890aa9bcebf8c52e71f3c2fd7fcb55feb40d04e6",
+        "qualityGrade": "C"
+      }
+    ]
   }
 }
