@@ -1,0 +1,178 @@
+{
+  "program": "istanbul-radius-quality-v2",
+  "date": "2026-12-12",
+  "timezone": "Europe/Istanbul",
+  "baselineFile": ".github/automation-state/olta-growth-baseline-2026-12-12.json",
+  "baselineMainSha": "3b0ce1b0c4f5c9c3c7c6da1baa5625871d76d256",
+  "startingLiveSha": "3b0ce1b0c4f5c9c3c7c6da1baa5625871d76d256",
+  "scopePhase": "Türkiye",
+  "searchRadiusKm": 410,
+  "istanbulExhaustedEvidence": "Önceki İstanbul ve yakın bölge taraması ile 8–11 Aralık özel kuyrukları korundu. Eskişehir ve Çankırı için DKMP olta etkinliği ve suya özgü sazan kayıtlarına, yer yasağı eklerine ve güncel park bilgilerine ulaşıldı.",
+  "indexReleaseCap": 2,
+  "newRouteSlugs": [
+    "eskisehir-mihaliccik-omerkoy-goleti",
+    "cankiri-yaprakli-hazim-dagli-goleti"
+  ],
+  "promotionSlugs": [
+    "ankara-500km-bolu-sunnet-golu",
+    "ankara-500km-amasya-borabay-golu",
+    "ulusal-trabzon-sera-golu"
+  ],
+  "indexReleaseSlugs": [
+    "eskisehir-mihaliccik-omerkoy-goleti",
+    "cankiri-yaprakli-hazim-dagli-goleti"
+  ],
+  "maintenanceOnlySlugs": [],
+  "eligibleReviewedSlugs": [
+    "ankara-500km-bolu-sunnet-golu",
+    "ankara-500km-amasya-borabay-golu",
+    "ulusal-trabzon-sera-golu"
+  ],
+  "candidateQueue": ".github/automation-state/olta-avlak-candidates-2026-12-12.json",
+  "catchup": {
+    "newPagesOutstandingAtStart": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 2,
+      "2026-12-08": 2,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-11": 2
+    },
+    "dailyTargetSlugs": [
+      "eskisehir-mihaliccik-omerkoy-goleti",
+      "cankiri-yaprakli-hazim-dagli-goleti"
+    ],
+    "plannedCatchup": [],
+    "completedCatchup": [],
+    "newPagesOutstandingAfterPublication": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 2,
+      "2026-12-08": 2,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-11": 2
+    },
+    "reason": "Önceki açık günler korunur, 12 Aralık iki yeni avlağı bu günün teslimidir."
+  },
+  "decisions": [
+    {
+      "slug": "eskisehir-mihaliccik-omerkoy-goleti",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 250.711,
+      "identityAndSpecies": "Ömerköy sulama göleti ile Yunus Emre Tabiat Parkı aynı su çevresindedir. 2022 resmî sazan salımı türün suya bırakıldığını gösterir.",
+      "access": "Koordinat, tabiat parkının genel yaklaşımını gösterir. Park işletmesinden açık olta kıyısını ve giriş koşullarını aynı gün doğrulayın.",
+      "law": "6/2 içsu ve orman içi su kuralları uygulanır. Ek 4 ve 5 içinde gölete özgü yasak saptanmadı. Yalnız park idaresinin oltaya açık gösterdiği kıyıyı kullanın; ziyaretçi girişi tek başına av izni değildir.",
+      "sources": [
+        "https://eskisehir.tarimorman.gov.tr/Sayfalar/GormeEngellilerDetay.aspx?Liste=Haber&OgeId=1045",
+        "https://ekotaban.tarimorman.gov.tr/alan/1802",
+        "https://bolge03.dsi.gov.tr/Sayfa/Detay/898",
+        "https://mihaliccik.bel.tr/",
+        "https://dogadakiler.com/Tabiat-Parklari/eskisehir-Tabiat-Parklari/Yunus-Emre-Tabiat-Parki/",
+        "https://eskisehir.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=d767b4c9-9ecb-483e-a273-fa5af3431f59&TermStoreId=368e785b-af33-487d-a98d-c11d5495130b&UrlSuffix=707",
+        "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4-1.pdf",
+        "https://sanliurfa.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=572",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    },
+    {
+      "slug": "cankiri-yaprakli-hazim-dagli-goleti",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 402.906,
+      "identityAndSpecies": "Yapraklı Yüklüköy yaylasında yer alan tabiat parkının merkezindeki gölette DKMP sazan varlığını tespit etmiştir. Park işletmesi olta etkinliğini listeler.",
+      "access": "Koordinat, tabiat parkının genel yaklaşımını gösterir. Park işletmesinden açık olta kıyısını ve giriş koşullarını aynı gün doğrulayın.",
+      "law": "6/2 içsu ve orman içi su kuralları uygulanır. Ek 4 ve 5 içinde gölete özgü yasak saptanmadı. Yalnız park idaresinin oltaya açık gösterdiği kıyıyı kullanın; ziyaretçi girişi tek başına av izni değildir.",
+      "sources": [
+        "https://ekotaban.tarimorman.gov.tr/alan/328",
+        "https://hazimdagliglamping.com/",
+        "https://www.kuzka.gov.tr/paylasim/yayinlar/rapor_analiz/20210302_TR82_Bolgesi_Karavan_Turizmi_Saha_Tespit_Raporu.pdf#page=31",
+        "https://www.cankiripostasi.com/hazim-dagli-tabiat-parki-ziyaretci-akinina-ugruyor",
+        "https://cankiri.tarimorman.gov.tr/Haber/1251/Cankirida-Su-Urunleri-Avlanma-Yasagi-Sona-Eriyor",
+        "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4-1.pdf",
+        "https://sanliurfa.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=572",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    },
+    {
+      "slug": "ankara-500km-bolu-sunnet-golu",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 178.974,
+      "identityAndSpecies": "DKMP park profili gölde sazan ve kadife bulunduğunu ve balık tutma yasağını kaydeder.",
+      "access": "Av planı yapılmamalıdır. Yürüyüş ve seyir alanlarında görevli uyarılarına uyun.",
+      "law": "6/2 Ek 4 Sünnet Gölü’nü tamamen yasak içsular arasında listeler.",
+      "sources": [
+        "https://ekotaban.tarimorman.gov.tr/alan/372",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4-1.pdf",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    },
+    {
+      "slug": "ankara-500km-amasya-borabay-golu",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 603.31,
+      "identityAndSpecies": "DKMP gölde sazan ve yayın bulunduğunu belirtir. Kültür Portalı 14 Eylül 2026 güncellenen sayfasında sportif oltayı kaydeder.",
+      "access": "Parkın genel ziyareti belgeli; yerel av kıyısı ve güncel işletme koşulları araştırılıyor.",
+      "law": "Güncel koruma planındaki oltaya ayrılmış kıyı sınırı ayrıca teyit edilmelidir.",
+      "sources": [
+        "https://ekotaban.tarimorman.gov.tr/tr/Harita/Alan?id=241",
+        "https://www.kulturportali.gov.tr/turkiye/amasya/turizmaktiviteleri/sportif-olta-balikciligi-boraboy-golu",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    },
+    {
+      "slug": "ulusal-trabzon-sera-golu",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 892.084,
+      "identityAndSpecies": "DKMP göle 1981 yılında aynalı sazan salındığını kaydeder. Bu tarihli balıklandırma güncel stok ölçümü değildir.",
+      "access": "Kıyıda görevli izni ve avlanabilir yer belirlenmeden av planı yapılmamalıdır.",
+      "law": "Park profili olta için görevli izni alınabileceğini belirtir. Güncel yerel koşul ve kıyı sınırı teyit bekliyor.",
+      "sources": [
+        "https://ekotaban.tarimorman.gov.tr/alan/358",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    }
+  ],
+  "publication": {
+    "verified": false,
+    "productionStatus": "pending",
+    "newRoutesPublished": 0,
+    "actualConfidencePromotions": 0,
+    "existingRoutesReleased": 0,
+    "indexReleases": 0,
+    "pages": []
+  }
+}

@@ -1,3 +1,5 @@
+import { growthRoutes20261212 } from "./meralar-growth-2026-12-12";
+import { applyDailyAvlakQuality20261212 } from "./meralar-daily-quality-2026-12-12";
 import { applyDailyAvlakQuality20261206 } from "./meralar-daily-quality-2026-12-06";
 import { coastalRoute20261206 } from "./meralar-growth-2026-12-06-coastal";
 import { karaburunRoute20261206 } from "./meralar-growth-2026-12-06-karaburun";
@@ -473,6 +475,11 @@ for (const route of [karaburunRoute20261206, coastalRoute20261206]) {
  routeMap.set(route.slug, route);
 }
 applyDailyAvlakQuality20261206(routeMap);
+for (const route of growthRoutes20261212) {
+  if (routeMap.has(route.slug)) throw new Error(`Yeni rota çakışması: ${route.slug}`);
+  routeMap.set(route.slug, route);
+}
+applyDailyAvlakQuality20261212(routeMap);
 export const meralar:EnrichedMera[]=[...routeMap.values()];
 const repeatedActiveSlugs=[...new Set(meralar.map((m)=>m.slug).filter((slug,index,all)=>all.indexOf(slug)!==index))];
 if(repeatedActiveSlugs.length)throw new Error(`Aktif rota veri kümesinde yinelenen slug var: ${repeatedActiveSlugs.join(", ")}`);
