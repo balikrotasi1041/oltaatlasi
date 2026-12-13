@@ -180,12 +180,69 @@
     }
   ],
   "publication": {
-    "verified": false,
-    "productionStatus": "pending",
-    "newRoutesPublished": 0,
-    "actualConfidencePromotions": 0,
+    "verified": true,
+    "productionStatus": "success",
+    "newRoutesPublished": 2,
+    "actualConfidencePromotions": 3,
     "existingRoutesReleased": 0,
-    "indexReleases": 0,
-    "pages": []
+    "indexReleases": 2,
+    "mergedMainSha": "7081406540961357d28f02539f302e73ff33b365",
+    "liveSha": "7081406540961357d28f02539f302e73ff33b365",
+    "pr": "https://github.com/balikrotasi1041/oltaatlasi/pull/241",
+    "ciRunId": 49096280532,
+    "productionRunId": 49096430603,
+    "verifiedAt": "2026-12-13T13:10:00+03:00",
+    "pages": [
+      {
+        "slug": "usak-esme-takmak-goleti",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/usak-esme-takmak-goleti/",
+        "inSitemap": true,
+        "liveSha": "7081406540961357d28f02539f302e73ff33b365",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "usak-banaz-kizilcasogut-goleti",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/usak-banaz-kizilcasogut-goleti/",
+        "inSitemap": true,
+        "liveSha": "7081406540961357d28f02539f302e73ff33b365",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "ankara-500km-usak-ucpinar-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-ucpinar-goleti/",
+        "inSitemap": false,
+        "liveSha": "7081406540961357d28f02539f302e73ff33b365",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-usak-gogem-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-gogem-goleti/",
+        "inSitemap": false,
+        "liveSha": "7081406540961357d28f02539f302e73ff33b365",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-usak-ahat-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-ahat-goleti/",
+        "inSitemap": false,
+        "liveSha": "7081406540961357d28f02539f302e73ff33b365",
+        "qualityGrade": "C"
+      }
+    ]
   }
 }

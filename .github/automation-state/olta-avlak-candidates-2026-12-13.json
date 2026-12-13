@@ -30,8 +30,8 @@
         "https://sanliurfa.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=572",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "decision": "planned_index",
-      "liveVerified": false
+      "decision": "live_index",
+      "liveVerified": true
     },
     {
       "slug": "usak-banaz-kizilcasogut-goleti",
@@ -54,8 +54,8 @@
         "https://sanliurfa.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=572",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "decision": "planned_index",
-      "liveVerified": false
+      "decision": "live_index",
+      "liveVerified": true
     }
   ],
   "promotionQueue": [
@@ -64,7 +64,7 @@
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_planned_hold",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://arastirma.tarimorman.gov.tr/sarem/Belgeler/PdfDosyalar/U%C5%9Fak%20%C4%B0li%20Bal%C4%B1k%20Faunas%C4%B1.pdf#page=69",
         "https://usak.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=75e4c318-41ca-41af-939c-a5f9ed498c10&TermSetId=b3cf7237-6ff8-4b42-9dd4-52b1ba318b06&TermStoreId=368e785b-af33-487d-a98d-c11d5495130b&UrlSuffix=462%2FIlimizde-Su-Urunleri-Avciligi-Ve-Satis-Yasaklari",
@@ -73,14 +73,14 @@
         "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "liveVerified": false
+      "liveVerified": true
     },
     {
       "slug": "ankara-500km-usak-gogem-goleti",
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_planned_hold",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=121",
         "https://www.usakolay.com/yasam/usakta-231-bin-500-sazan-yavrusu-goletlere-birakildi-57764h",
@@ -91,14 +91,14 @@
         "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "liveVerified": false
+      "liveVerified": true
     },
     {
       "slug": "ankara-500km-usak-ahat-goleti",
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_planned_hold",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=134",
         "https://www.usakolay.com/yasam/usakta-231-bin-500-sazan-yavrusu-goletlere-birakildi-57764h",
@@ -108,7 +108,7 @@
         "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "liveVerified": false
+      "liveVerified": true
     }
   ],
   "indexReleaseQueue": {
@@ -120,15 +120,72 @@
       "istanbul-silivri-gumusyaka-acik-kiyi",
       "edirne-merkez-tayakadin-koyu-goleti"
     ],
-    "status": "Pazar: iki yeni avlak için kota ayırıldı; yayın doğrulaması bekliyor."
+    "status": "Pazar: 2/2 yeni avlak canlı doğrulandı. Eski HOLD sırası açık."
   },
   "publication": {
-    "verified": false,
-    "productionStatus": "pending",
-    "newRoutesPublished": 0,
-    "actualConfidencePromotions": 0,
+    "verified": true,
+    "productionStatus": "success",
+    "newRoutesPublished": 2,
+    "actualConfidencePromotions": 3,
     "existingRoutesReleased": 0,
-    "indexReleases": 0,
-    "pages": []
+    "indexReleases": 2,
+    "mergedMainSha": "7081406540961357d28f02539f302e73ff33b365",
+    "liveSha": "7081406540961357d28f02539f302e73ff33b365",
+    "pr": "https://github.com/balikrotasi1041/oltaatlasi/pull/241",
+    "ciRunId": 49096280532,
+    "productionRunId": 49096430603,
+    "verifiedAt": "2026-12-13T13:10:00+03:00",
+    "pages": [
+      {
+        "slug": "usak-esme-takmak-goleti",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/usak-esme-takmak-goleti/",
+        "inSitemap": true,
+        "liveSha": "7081406540961357d28f02539f302e73ff33b365",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "usak-banaz-kizilcasogut-goleti",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/usak-banaz-kizilcasogut-goleti/",
+        "inSitemap": true,
+        "liveSha": "7081406540961357d28f02539f302e73ff33b365",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "ankara-500km-usak-ucpinar-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-ucpinar-goleti/",
+        "inSitemap": false,
+        "liveSha": "7081406540961357d28f02539f302e73ff33b365",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-usak-gogem-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-gogem-goleti/",
+        "inSitemap": false,
+        "liveSha": "7081406540961357d28f02539f302e73ff33b365",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-usak-ahat-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-ahat-goleti/",
+        "inSitemap": false,
+        "liveSha": "7081406540961357d28f02539f302e73ff33b365",
+        "qualityGrade": "C"
+      }
+    ]
   }
 }
