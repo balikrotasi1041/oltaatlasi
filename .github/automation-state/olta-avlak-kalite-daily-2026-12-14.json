@@ -1,0 +1,174 @@
+{
+  "program": "istanbul-radius-quality-v2",
+  "date": "2026-12-14",
+  "timezone": "Europe/Istanbul",
+  "baselineFile": ".github/automation-state/olta-growth-baseline-2026-12-14.json",
+  "baselineMainSha": "02aefecb762950c6be38af75b3eb7a7763f2364d",
+  "startingLiveSha": "96beb56d77af4773942a4b44144c6bca6e4a88a7",
+  "scopePhase": "Türkiye",
+  "searchRadiusKm": 760,
+  "istanbulExhaustedEvidence": "Önceki İstanbul/410 km kapsamı korundu. Çanakkale Kepez güncel yarışma sonucu doğrulandı. Yakındaki Şamlı, Dolhan, Sergen, Turgutbey ve Baltalı için erişim/tür/yasak eksikleri sürüyor; mevcut Torkul, Topuk, Kurugöl, Mordoğan ve Kumcağız tekrar oluşturulmadı. İkinci uygun aday için Adana’ya genişletildi; Zeytinbeli halk plajı ASOF av kaydı ve belediye erişim kaydıyla eşleşti.",
+  "indexReleaseCap": 2,
+  "newRouteSlugs": [
+    "canakkale-merkez-kepez-halk-plaji",
+    "adana-yumurtalik-zeytinbeli-halk-plaji"
+  ],
+  "promotionSlugs": [
+    "ankara-500km-usak-kizilhisar-goleti",
+    "ankara-500km-usak-gullubag-goleti",
+    "ankara-500km-usak-isalar-goleti"
+  ],
+  "indexReleaseSlugs": [
+    "canakkale-merkez-kepez-halk-plaji",
+    "adana-yumurtalik-zeytinbeli-halk-plaji"
+  ],
+  "maintenanceOnlySlugs": [],
+  "eligibleReviewedSlugs": [
+    "ankara-500km-usak-kizilhisar-goleti",
+    "ankara-500km-usak-gullubag-goleti",
+    "ankara-500km-usak-isalar-goleti"
+  ],
+  "candidateQueue": ".github/automation-state/olta-avlak-candidates-2026-12-14.json",
+  "catchup": {
+    "newPagesOutstandingAtStart": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 2,
+      "2026-12-08": 2,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-11": 2
+    },
+    "dailyTargetSlugs": [
+      "canakkale-merkez-kepez-halk-plaji",
+      "adana-yumurtalik-zeytinbeli-halk-plaji"
+    ],
+    "plannedCatchup": [],
+    "completedCatchup": [],
+    "newPagesOutstandingAfterPublication": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 2,
+      "2026-12-08": 2,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-11": 2
+    },
+    "reason": "Önceki açık günler korunur, 14 Aralık iki yeni avlağı bugünün teslimidir."
+  },
+  "decisions": [
+    {
+      "slug": "canakkale-merkez-kepez-halk-plaji",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 242.191,
+      "identityAndSpecies": "Kepez belediye plajında 21–22 Kasım 2026 tarihindeki İl Tarım ve Orman Müdürlüğü organizasyonunda çipura tutulduğu kaydedildi. Yüzme plajı ve balıkçılık kullanımı ayrı değerlendirilmelidir.",
+      "access": "Kepez Halk Plajı sahil yolu üzerinden kamusal yaklaşım. Sadece yüzme ve tekne alanları dışında, görevlilerin izin verdiği kıyıda avlanın.",
+      "law": "6/2 ve 2026/26 kapsamında boğaz trafik ayrım şeridinde av yasaktır. Liman, güvenlik alanı, yüzme ve işaretli yasak bölge dışında kalan açık kıyıyla sınırlıdır; şerit sınırı belirsizse olta atmayın.",
+      "sources": [
+        "https://www.biganinsesi.com/canakkalede-sona-erdi-2",
+        "https://www.gmka.gov.tr/dokumanlar/yayinlar/Canakkale-Turizm-Envanteri-Strateji-Calismasi.pdf#page=13",
+        "https://dergipark.org.tr/en/download/article-file/4653659#page=12",
+        "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/267/",
+        "https://www.kaleninsesi.com/kepez-halk-plajinda-balik-tutma-yarismasi-30-takim-455-balik"
+      ]
+    },
+    {
+      "slug": "adana-yumurtalik-zeytinbeli-halk-plaji",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 751.772,
+      "identityAndSpecies": "Yumurtalık Zeytinbeli Halk Plajı, 2026 ASOF turnuvasında mırmır yakalanması belgelenen kumlu kıyıdır. Yalnız plaj işletmesinin açık gösterdiği ve koruma sınırları dışında kalan bölüm değerlendirilir.",
+      "access": "Yumurtalık’tan batıya doğru halk plajı yaklaşımı. Pin plaj genel konumudur; özel tesis, lagün, koruma ve yüzme bölgesine geçmeyin.",
+      "law": "6/2 deniz avcılığı tür, boy, miktar, dönem ve yer hükümleri ile 2025/12 ve 2026/26 değişiklikleri geçerlidir. Yalnız halk plajının izinli açık kıyısı; Yumurtalık lagünleri, liman ve askeri/koruma bölgeleri rota dışıdır. Deniz kaplumbağası yuvalama sahaları ve yerel koruma levhalarına uyun, kapalı alanda avlanmayın.",
+      "sources": [
+        "https://www.asofed.org.tr/haberler/45-8-akdeniz-surfcasting-turnuvasi-sonuc-bildirgesi.html",
+        "https://rota.adana.bel.tr/kesfet",
+        "https://www.beachatlas.com/adana-zeytinbeli-plaj",
+        "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/267/",
+        "https://webdosya.csb.gov.tr/v2/mpgm/2026/09/O35-20260903115626.pdf#page=1"
+      ]
+    },
+    {
+      "slug": "ankara-500km-usak-kizilhisar-goleti",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 259.898,
+      "identityAndSpecies": "Banaz DSİ sulama göleti saha formunda sazan kayıtlıdır.",
+      "access": "Kamusal olta kıyısı ve işletme statüsü henüz doğrulanmadı; av planı yapılmamalıdır.",
+      "law": "6/2 ulusal kuralları ve güncel il/ilçe kiralama, koruma ve erişim kararları doğrulanmalıdır. Tarihi orman içi kapalı sulak alan çalışması nedeniyle güncel DKMP izni özellikle teyit edilmelidir.",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=145",
+        "https://www.usakolay.com/yasam/usakta-231-bin-500-sazan-yavrusu-goletlere-birakildi-57764h",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    },
+    {
+      "slug": "ankara-500km-usak-gullubag-goleti",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 292.588,
+      "identityAndSpecies": "Eşme Eğridere üzerindeki sulama göletinde sazan ve Carassius gibelio kayıtlıdır.",
+      "access": "Kamusal olta kıyısı ve işletme statüsü henüz doğrulanmadı; av planı yapılmamalıdır.",
+      "law": "6/2 ulusal kuralları ve güncel il/ilçe kiralama, koruma ve erişim kararları doğrulanmalıdır.",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=156",
+        "https://www.usakolay.com/yasam/usakta-231-bin-500-sazan-yavrusu-goletlere-birakildi-57764h",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    },
+    {
+      "slug": "ankara-500km-usak-isalar-goleti",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 280.318,
+      "identityAndSpecies": "Eşme Çınarlı Deresi sulama göletinde sazan ve Carassius gibelio kayıtlıdır; İsalar HİS ayrı gölettir.",
+      "access": "Kamusal olta kıyısı ve işletme statüsü henüz doğrulanmadı; av planı yapılmamalıdır.",
+      "law": "6/2 ulusal kuralları ve güncel il/ilçe kiralama, koruma ve erişim kararları doğrulanmalıdır.",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=158",
+        "https://www.usakolay.com/yasam/usakta-231-bin-500-sazan-yavrusu-goletlere-birakildi-57764h",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    }
+  ],
+  "publication": {
+    "verified": false,
+    "productionStatus": "pending",
+    "newRoutesPublished": 0,
+    "actualConfidencePromotions": 0,
+    "existingRoutesReleased": 0,
+    "indexReleases": 0,
+    "pages": []
+  }
+}
