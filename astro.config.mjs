@@ -3,7 +3,6 @@ import sitemap from "@astrojs/sitemap";
 import { meralar } from "./src/data/meralar-tumu.ts";
 import { baliklar, balikContentUpdatedAt } from "./src/data/baliklar.ts";
 import { rehberler } from "./src/data/rehber-katalogu.ts";
-import { dunyaBalikcilikYazilari } from "./src/data/dunya-balikcilik.ts";
 import { slugifyTr } from "./src/utils/slug.ts";
 import { seoDemandTargets } from "./src/data/seo-demand-targets.ts";
 
@@ -50,12 +49,9 @@ for (const fish of baliklar) rememberDate(`/baliklar/${fish.slug}/`, balikConten
 rememberDate("/baliklar/", balikContentUpdatedAt);
 for (const guide of rehberler) rememberDate(`/rehberler/${guide.slug}/`, guide.updatedAt);
 rememberDate("/rehberler/", latestDate(rehberler));
-for (const article of dunyaBalikcilikYazilari) rememberDate(`/dunyada-balikcilik/${article.slug}/`, article.sourceCheckedAt || article.publishedAt);
-rememberDate("/dunyada-balikcilik/", latestDate(dunyaBalikcilikYazilari.map((article) => ({ updatedAt: article.sourceCheckedAt || article.publishedAt }))));
 rememberDate("/yazilar/", latestDate([
   ...meralar,
   ...rehberler,
-  ...dunyaBalikcilikYazilari.map((article) => ({ updatedAt: article.sourceCheckedAt || article.publishedAt })),
 ]));
 
 export default defineConfig({
