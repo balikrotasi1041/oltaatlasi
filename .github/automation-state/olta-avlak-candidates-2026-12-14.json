@@ -25,8 +25,8 @@
         "https://www.tarimorman.gov.tr/HHGM/Haber/267/",
         "https://www.kaleninsesi.com/kepez-halk-plajinda-balik-tutma-yarismasi-30-takim-455-balik"
       ],
-      "decision": "planned_index",
-      "liveVerified": false
+      "decision": "live_index",
+      "liveVerified": true
     },
     {
       "slug": "adana-yumurtalik-zeytinbeli-halk-plaji",
@@ -43,8 +43,8 @@
         "https://www.tarimorman.gov.tr/HHGM/Haber/267/",
         "https://webdosya.csb.gov.tr/v2/mpgm/2026/09/O35-20260903115626.pdf#page=1"
       ],
-      "decision": "planned_index",
-      "liveVerified": false
+      "decision": "live_index",
+      "liveVerified": true
     }
   ],
   "promotionQueue": [
@@ -53,7 +53,7 @@
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_planned_hold",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=145",
         "https://www.usakolay.com/yasam/usakta-231-bin-500-sazan-yavrusu-goletlere-birakildi-57764h",
@@ -61,14 +61,14 @@
         "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "liveVerified": false
+      "liveVerified": true
     },
     {
       "slug": "ankara-500km-usak-gullubag-goleti",
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_planned_hold",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=156",
         "https://www.usakolay.com/yasam/usakta-231-bin-500-sazan-yavrusu-goletlere-birakildi-57764h",
@@ -76,14 +76,14 @@
         "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "liveVerified": false
+      "liveVerified": true
     },
     {
       "slug": "ankara-500km-usak-isalar-goleti",
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_planned_hold",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=158",
         "https://www.usakolay.com/yasam/usakta-231-bin-500-sazan-yavrusu-goletlere-birakildi-57764h",
@@ -91,7 +91,7 @@
         "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
         "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
       ],
-      "liveVerified": false
+      "liveVerified": true
     }
   ],
   "indexReleaseQueue": {
@@ -103,15 +103,72 @@
       "istanbul-silivri-gumusyaka-acik-kiyi",
       "edirne-merkez-tayakadin-koyu-goleti"
     ],
-    "status": "Pazartesi: iki yeni avlağa kota ayrıldı; canlı doğrulama bekliyor."
+    "status": "Pazartesi: 2/2 yeni avlak canlı doğrulandı. Eski HOLD sırası açık."
   },
   "publication": {
-    "verified": false,
-    "productionStatus": "pending",
-    "newRoutesPublished": 0,
-    "actualConfidencePromotions": 0,
+    "verified": true,
+    "productionStatus": "success",
+    "newRoutesPublished": 2,
+    "actualConfidencePromotions": 3,
     "existingRoutesReleased": 0,
-    "indexReleases": 0,
-    "pages": []
+    "indexReleases": 2,
+    "mergedMainSha": "37f7dcb1b3779c3b31d8675092104914fa8bc10f",
+    "liveSha": "37f7dcb1b3779c3b31d8675092104914fa8bc10f",
+    "pr": "https://github.com/balikrotasi1041/oltaatlasi/pull/244",
+    "ciRunId": 49250165699,
+    "productionRunId": 49250440380,
+    "verifiedAt": "2026-12-14T12:08:31+03:00",
+    "pages": [
+      {
+        "slug": "canakkale-merkez-kepez-halk-plaji",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/canakkale-merkez-kepez-halk-plaji/",
+        "inSitemap": true,
+        "liveSha": "37f7dcb1b3779c3b31d8675092104914fa8bc10f",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "adana-yumurtalik-zeytinbeli-halk-plaji",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/adana-yumurtalik-zeytinbeli-halk-plaji/",
+        "inSitemap": true,
+        "liveSha": "37f7dcb1b3779c3b31d8675092104914fa8bc10f",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "ankara-500km-usak-kizilhisar-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-kizilhisar-goleti/",
+        "inSitemap": false,
+        "liveSha": "37f7dcb1b3779c3b31d8675092104914fa8bc10f",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-usak-gullubag-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-gullubag-goleti/",
+        "inSitemap": false,
+        "liveSha": "37f7dcb1b3779c3b31d8675092104914fa8bc10f",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-usak-isalar-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-isalar-goleti/",
+        "inSitemap": false,
+        "liveSha": "37f7dcb1b3779c3b31d8675092104914fa8bc10f",
+        "qualityGrade": "C"
+      }
+    ]
   }
 }
