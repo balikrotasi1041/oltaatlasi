@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-15",
+  "center": {
+    "lat": 41.0082,
+    "lng": 28.9784
+  },
+  "previousRadiusKm": 760,
+  "currentRadiusKm": 760,
+  "dailyNewResearchRadiusKm": 675.414,
+  "phase": "Türkiye",
+  "coverage": "Önceki 760 km kapsamı korundu. Karabiga ve Eceabat yarışma duyuruları incelendi; suya özgü yakalanan tür veya kesin kıyı kaydı yeterli bulunmadı. Fatsa yarışmasında kesin tür ve alan eksik. Mordoğan mevcut rota. İki yeni kamusal kıyı Sevgi Plajı ve Susanoğlu için rota özelinde tür kaydı ile kurumsal erişim ve mevzuat eşleştirildi. Tesis ve koruma kısıtları açıkça yazıldı.",
+  "newRouteQueue": [
+    {
+      "slug": "aydin-kusadasi-davutlar-sevgi-plaji",
+      "name": "Davutlar Sevgi Plajı",
+      "distanceKmFromIstanbulCenter": 392.304,
+      "grade": "C+",
+      "plannedIndexing": "index",
+      "sources": [
+        "https://ankahaber.net/haber/detay/kusadasinda_oltalar_yaristi_269666",
+        "https://webdosya.csb.gov.tr/db/aydin/icerikler/deniz-copleri-il-eylem-plani-2025-2029-20240904131543.pdf#page=46",
+        "https://www.kusadasi.bel.tr/index.php/tr/ada-camping-p213",
+        "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1692",
+        "https://www.tatilrehberi.org/kamp/kusadasi-ada-camping",
+        "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ],
+      "decision": "planned_index",
+      "liveVerified": false
+    },
+    {
+      "slug": "mersin-silifke-susanoglu-halk-plaji",
+      "name": "Susanoğlu Halk Plajı",
+      "distanceKmFromIstanbulCenter": 675.414,
+      "grade": "C+",
+      "plannedIndexing": "index",
+      "sources": [
+        "https://www.youtube.com/watch?v=_WxUVeVzAAA",
+        "https://www.mersin.bel.tr/haber/8-altin-kanca-surfcasting-turnuvasi-tamamlandi-1759731120",
+        "https://www.mavibayrak.org.tr/english/beach.aspx?plaj_refno=1852",
+        "https://mersin.ktb.gov.tr/TR-73405/mavi-bayrakli-plajlar-ve-tesisler.html",
+        "https://www.memleketimdijital.com/mersin/silifke/gezilecek-yerler/susanoglu-atakent-halk-plaji-silifke",
+        "https://webdosya.csb.gov.tr/db/mersin/icerikler/mers-n-den-z-copler--il-eylem-plani-2025-2029-20250414132822.pdf#page=58",
+        "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ],
+      "decision": "planned_index",
+      "liveVerified": false
+    }
+  ],
+  "promotionQueue": [
+    {
+      "slug": "ankara-500km-usak-yesilkavak-goleti",
+      "before": "D",
+      "after": "C",
+      "indexing": "hold",
+      "decision": "promotion_planned_hold",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=169",
+        "https://esme.gov.tr/ilce-tarim-mudurlugu",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ],
+      "liveVerified": false
+    },
+    {
+      "slug": "ankara-500km-usak-alahabali-goleti",
+      "before": "D",
+      "after": "C",
+      "indexing": "hold",
+      "decision": "promotion_planned_hold",
+      "sources": [
+        "https://webdosya.csb.gov.tr/db/ced/icerikler/usak_icdr-2023-20240909145702.pdf#page=199",
+        "https://esme.gov.tr/ilce-tarim-mudurlugu",
+        "https://webdosya.csb.gov.tr/db/ced/icerikler/2020_usak_il_cevre_durum_raporu-20210929160257.pdf#page=26",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ],
+      "liveVerified": false
+    },
+    {
+      "slug": "ankara-500km-usak-poslu-goleti",
+      "before": "D",
+      "after": "C",
+      "indexing": "hold",
+      "decision": "promotion_planned_hold",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=163",
+        "https://esme.gov.tr/ilce-tarim-mudurlugu",
+        "https://www.esme.gov.tr/goletler",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ],
+      "liveVerified": false
+    }
+  ],
+  "indexReleaseQueue": {
+    "previouslyVerifiedHeldSlugs": [
+      "sakarya-kaynarca-kulakli-goleti",
+      "istanbul-sariyer-buyukdere-fener-yakini-acik-kiyi",
+      "istanbul-buyukcekmece-sinanoba-marina24-onu-park-kiyisi",
+      "istanbul-silivri-semizkumlar-acik-kiyi",
+      "istanbul-silivri-gumusyaka-acik-kiyi",
+      "edirne-merkez-tayakadin-koyu-goleti"
+    ],
+    "status": "Salı: iki yeni avlağa kota ayrıldı; canlı doğrulama bekliyor."
+  },
+  "publication": {
+    "verified": false,
+    "productionStatus": "pending",
+    "newRoutesPublished": 0,
+    "actualConfidencePromotions": 0,
+    "existingRoutesReleased": 0,
+    "indexReleases": 0,
+    "pages": []
+  }
+}

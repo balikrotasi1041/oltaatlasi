@@ -1,0 +1,179 @@
+{
+  "program": "istanbul-radius-quality-v2",
+  "date": "2026-12-15",
+  "timezone": "Europe/Istanbul",
+  "baselineFile": ".github/automation-state/olta-growth-baseline-2026-12-15.json",
+  "baselineMainSha": "d544102f9dd1247d0d9061c9fcec0b878ec5bc7a",
+  "startingLiveSha": "d544102f9dd1247d0d9061c9fcec0b878ec5bc7a",
+  "scopePhase": "Türkiye",
+  "searchRadiusKm": 760,
+  "istanbulExhaustedEvidence": "Önceki 760 km kapsamı korundu. Karabiga ve Eceabat yarışma duyuruları incelendi; suya özgü yakalanan tür veya kesin kıyı kaydı yeterli bulunmadı. Fatsa yarışmasında kesin tür ve alan eksik. Mordoğan mevcut rota. İki yeni kamusal kıyı Sevgi Plajı ve Susanoğlu için rota özelinde tür kaydı ile kurumsal erişim ve mevzuat eşleştirildi. Tesis ve koruma kısıtları açıkça yazıldı.",
+  "indexReleaseCap": 2,
+  "newRouteSlugs": [
+    "aydin-kusadasi-davutlar-sevgi-plaji",
+    "mersin-silifke-susanoglu-halk-plaji"
+  ],
+  "promotionSlugs": [
+    "ankara-500km-usak-yesilkavak-goleti",
+    "ankara-500km-usak-alahabali-goleti",
+    "ankara-500km-usak-poslu-goleti"
+  ],
+  "indexReleaseSlugs": [
+    "aydin-kusadasi-davutlar-sevgi-plaji",
+    "mersin-silifke-susanoglu-halk-plaji"
+  ],
+  "maintenanceOnlySlugs": [],
+  "eligibleReviewedSlugs": [
+    "ankara-500km-usak-yesilkavak-goleti",
+    "ankara-500km-usak-alahabali-goleti",
+    "ankara-500km-usak-poslu-goleti"
+  ],
+  "candidateQueue": ".github/automation-state/olta-avlak-candidates-2026-12-15.json",
+  "catchup": {
+    "newPagesOutstandingAtStart": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 2,
+      "2026-12-08": 2,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-11": 2
+    },
+    "dailyTargetSlugs": [
+      "aydin-kusadasi-davutlar-sevgi-plaji",
+      "mersin-silifke-susanoglu-halk-plaji"
+    ],
+    "plannedCatchup": [],
+    "completedCatchup": [],
+    "newPagesOutstandingAfterPublication": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 2,
+      "2026-12-08": 2,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-11": 2
+    },
+    "reason": "Önceki açık günler korunur, 15 Aralık iki yeni avlağı bugünün teslimidir."
+  },
+  "decisions": [
+    {
+      "slug": "aydin-kusadasi-davutlar-sevgi-plaji",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 392.304,
+      "identityAndSpecies": "Davutlar Sevgi Plajı’nın Ada Camping yakınındaki kumluk kıyısında 2025 belediye ve ESCODER turnuvasında minekop yakalandığı belgelenmiştir. Kamp tesisi kapalı olabilir; rota yalnız ayrı kamusal sahil yaklaşımı ve izinli kıyı kesimidir.",
+      "access": "Davutlar Adnan Kahveci Caddesi üzerinden Sevgi Plajı’nın kamusal kıyı yoluna yaklaşın; kapalı kamp tesisine girmeyin. Plajın izinli açık bölümünü teyit edin.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri geçerlidir. 1 Nisan–15 Kasım arasında kıyıdan 200 metreyi geçmeyen şamandıralı yüzme alanlarında avcılık yasaktır; diğer dönemlerde de yerel yasak, işaretli yüzme ve koruma sahalarına uyun. Dilek Yarımadası Milli Parkı, delta ve diğer koruma sınırları rota dışıdır. TÜRÇEV halk plajı kaydında özel koruma alanı bulunmadığını bildirir ancak tesisin kapalı olduğu belirtilir; geçerli belediye talimatı önceliklidir.",
+      "sources": [
+        "https://ankahaber.net/haber/detay/kusadasinda_oltalar_yaristi_269666",
+        "https://webdosya.csb.gov.tr/db/aydin/icerikler/deniz-copleri-il-eylem-plani-2025-2029-20240904131543.pdf#page=46",
+        "https://www.kusadasi.bel.tr/index.php/tr/ada-camping-p213",
+        "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1692",
+        "https://www.tatilrehberi.org/kamp/kusadasi-ada-camping",
+        "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "mersin-silifke-susanoglu-halk-plaji",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 675.414,
+      "identityAndSpecies": "Silifke Atakent/Susanoğlu halk plajında belediye destekli sportif olta turnuvası düzenlendi. 2023 tarihli yerel avcı paylaşımında Susanoğlu için mırmır kaydı vardır; bu tekil av beyanı güncel stok garantisi değildir.",
+      "access": "Silifke–Mersin yolu üzerinden Atakent halk plajı kamusal girişine ulaşılır. Yalnız işaretli koruma ve yüzme alanları dışında, açık ve izinli kıyıda olta değerlendirin.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri geçerlidir. 1 Nisan–15 Kasım arasında kıyıdan 200 metreyi geçmeyen şamandıralı yüzme alanlarında avcılık yasaktır; diğer dönemlerde de yerel yasak, işaretli yüzme ve koruma sahalarına uyun. Göksu Deltası ÖÇKB, kaplumbağa yuvalama sahaları, arkeolojik koruma alanları ve kapalı kıyılar rota dışıdır. TÜRÇEV plaj-2 kaydında ÖÇKB ve yuvalama alanı olmadığı, arkeolojik sit bulunduğu belirtilir; yerel sınırlar ve levhalar bağlayıcıdır.",
+      "sources": [
+        "https://www.youtube.com/watch?v=_WxUVeVzAAA",
+        "https://www.mersin.bel.tr/haber/8-altin-kanca-surfcasting-turnuvasi-tamamlandi-1759731120",
+        "https://www.mavibayrak.org.tr/english/beach.aspx?plaj_refno=1852",
+        "https://mersin.ktb.gov.tr/TR-73405/mavi-bayrakli-plajlar-ve-tesisler.html",
+        "https://www.memleketimdijital.com/mersin/silifke/gezilecek-yerler/susanoglu-atakent-halk-plaji-silifke",
+        "https://webdosya.csb.gov.tr/db/mersin/icerikler/mers-n-den-z-copler--il-eylem-plani-2025-2029-20250414132822.pdf#page=58",
+        "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "ankara-500km-usak-yesilkavak-goleti",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 301.096,
+      "identityAndSpecies": "Yeşilkavak için sazan ve Carassius gibelio kayıtlı; rekreasyon potansiyeli geçmiş saha çalışmasıdır.",
+      "access": "Kamusal olta kıyısı ve işletme statüsü henüz doğrulanmadı; av planı yapılmamalıdır.",
+      "law": "6/2 ulusal kuralları ve güncel il/ilçe kiralama, koruma ve erişim kararları doğrulanmalıdır.",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=169",
+        "https://esme.gov.tr/ilce-tarim-mudurlugu",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    },
+    {
+      "slug": "ankara-500km-usak-alahabali-goleti",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 281.484,
+      "identityAndSpecies": "2008 Alahabalı Göleti Carassius gibelio tür kaydı.",
+      "access": "Kamusal olta kıyısı ve işletme statüsü henüz doğrulanmadı; av planı yapılmamalıdır.",
+      "law": "6/2 ulusal kuralları ve güncel il/ilçe kiralama, koruma ve erişim kararları doğrulanmalıdır. İçme suyu alma noktasına 300 m içinde avcılık yasaktır; koruma sınırı belirsizdir.",
+      "sources": [
+        "https://webdosya.csb.gov.tr/db/ced/icerikler/usak_icdr-2023-20240909145702.pdf#page=199",
+        "https://esme.gov.tr/ilce-tarim-mudurlugu",
+        "https://webdosya.csb.gov.tr/db/ced/icerikler/2020_usak_il_cevre_durum_raporu-20210929160257.pdf#page=26",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    },
+    {
+      "slug": "ankara-500km-usak-poslu-goleti",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 303.078,
+      "identityAndSpecies": "Poslu Göleti için sazan ve Carassius gibelio kayıtlı.",
+      "access": "Kamusal olta kıyısı ve işletme statüsü henüz doğrulanmadı; av planı yapılmamalıdır.",
+      "law": "6/2 ulusal kuralları ve güncel il/ilçe kiralama, koruma ve erişim kararları doğrulanmalıdır.",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=163",
+        "https://esme.gov.tr/ilce-tarim-mudurlugu",
+        "https://www.esme.gov.tr/goletler",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://www.tarimorman.gov.tr/HHGM/Haber/142/",
+        "https://rize.tarimorman.gov.tr/Lists/Duyuru/Attachments/361/20260916-5.pdf"
+      ]
+    }
+  ],
+  "publication": {
+    "verified": false,
+    "productionStatus": "pending",
+    "newRoutesPublished": 0,
+    "actualConfidencePromotions": 0,
+    "existingRoutesReleased": 0,
+    "indexReleases": 0,
+    "pages": []
+  }
+}
