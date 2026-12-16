@@ -168,12 +168,69 @@
     }
   ],
   "publication": {
-    "verified": false,
-    "productionStatus": "pending",
-    "newRoutesPublished": 0,
-    "actualConfidencePromotions": 0,
+    "verified": true,
+    "productionStatus": "success",
+    "newRoutesPublished": 2,
+    "actualConfidencePromotions": 3,
     "existingRoutesReleased": 0,
-    "indexReleases": 0,
-    "pages": []
+    "indexReleases": 2,
+    "mergedMainSha": "2b1f1e5b50af9268c9db5cf9aed68bf55cdcf88a",
+    "liveSha": "2b1f1e5b50af9268c9db5cf9aed68bf55cdcf88a",
+    "pr": "https://github.com/balikrotasi1041/oltaatlasi/pull/246",
+    "ciRunId": 49606374322,
+    "productionRunId": 49606711192,
+    "verifiedAt": "2026-12-15T20:50:19+03:00",
+    "pages": [
+      {
+        "slug": "aydin-kusadasi-davutlar-sevgi-plaji",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/aydin-kusadasi-davutlar-sevgi-plaji/",
+        "inSitemap": true,
+        "liveSha": "2b1f1e5b50af9268c9db5cf9aed68bf55cdcf88a",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "mersin-silifke-susanoglu-halk-plaji",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/mersin-silifke-susanoglu-halk-plaji/",
+        "inSitemap": true,
+        "liveSha": "2b1f1e5b50af9268c9db5cf9aed68bf55cdcf88a",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "ankara-500km-usak-yesilkavak-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-yesilkavak-goleti/",
+        "inSitemap": false,
+        "liveSha": "2b1f1e5b50af9268c9db5cf9aed68bf55cdcf88a",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-usak-alahabali-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-alahabali-goleti/",
+        "inSitemap": false,
+        "liveSha": "2b1f1e5b50af9268c9db5cf9aed68bf55cdcf88a",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-usak-poslu-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-poslu-goleti/",
+        "inSitemap": false,
+        "liveSha": "2b1f1e5b50af9268c9db5cf9aed68bf55cdcf88a",
+        "qualityGrade": "C"
+      }
+    ]
   }
 }
