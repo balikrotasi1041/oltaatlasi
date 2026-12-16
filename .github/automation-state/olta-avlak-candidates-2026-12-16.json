@@ -24,8 +24,8 @@
         "https://rize.tarimorman.gov.tr/Duyuru/311/",
         "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
       ],
-      "decision": "ready_for_pr",
-      "liveVerified": false
+      "decision": "live_index",
+      "liveVerified": true
     },
     {
       "slug": "bursa-harmancik-karaca-goleti",
@@ -45,8 +45,8 @@
         "https://rize.tarimorman.gov.tr/Duyuru/311/",
         "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
       ],
-      "decision": "ready_for_pr",
-      "liveVerified": false
+      "decision": "live_index",
+      "liveVerified": true
     }
   ],
   "promotionQueue": [
@@ -55,7 +55,7 @@
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_ready_hold",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=149",
         "https://webdosya.csb.gov.tr/db/scd/icerikler/ged-z-nhyp-scd-raporu-20190808111349.pdf#page=70",
@@ -63,14 +63,14 @@
         "https://rize.tarimorman.gov.tr/Duyuru/311/",
         "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
       ],
-      "liveVerified": false
+      "liveVerified": true
     },
     {
       "slug": "ankara-500km-usak-dumenler-goleti",
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_ready_hold",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=139",
         "https://usak.ktb.gov.tr/TR-75315/mesire-yerleri.html",
@@ -79,14 +79,14 @@
         "https://rize.tarimorman.gov.tr/Duyuru/311/",
         "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
       ],
-      "liveVerified": false
+      "liveVerified": true
     },
     {
       "slug": "ulusal-usak-ahmetler-baraj-golu",
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_ready_hold",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=153",
         "https://esme.gov.tr/ilce-tarim-mudurlugu",
@@ -94,7 +94,7 @@
         "https://rize.tarimorman.gov.tr/Duyuru/311/",
         "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
       ],
-      "liveVerified": false
+      "liveVerified": true
     }
   ],
   "indexReleaseQueue": {
@@ -103,15 +103,72 @@
       "kirklareli-luleburgaz-evrensekiz-goleti",
       "bursa-harmancik-karaca-goleti"
     ],
-    "status": "2 yeni öncelikli; kalan iki salım için kanıtlı uygun HOLD ayrıca değerlendirilecek."
+    "status": "Çarşamba 2/4 ortak kota kullanıldı. İki yeni avlak canlı doğrulandı; üç HOLD erişim/koruma şartları eksik."
   },
   "publication": {
-    "verified": false,
-    "productionStatus": "pending",
-    "newRoutesPublished": 0,
-    "actualConfidencePromotions": 0,
+    "verified": true,
+    "productionStatus": "success",
+    "newRoutesPublished": 2,
+    "actualConfidencePromotions": 3,
     "existingRoutesReleased": 0,
-    "indexReleases": 0,
-    "pages": []
+    "indexReleases": 2,
+    "mergedMainSha": "f5db71c2b3da568a559e2c39f62ddb669730d45e",
+    "liveSha": "f5db71c2b3da568a559e2c39f62ddb669730d45e",
+    "pr": "https://github.com/balikrotasi1041/oltaatlasi/pull/248",
+    "ciRunId": 49744886808,
+    "productionRunId": 49745135404,
+    "verifiedAt": "2026-12-16T10:39:11+03:00",
+    "pages": [
+      {
+        "slug": "kirklareli-luleburgaz-evrensekiz-goleti",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/kirklareli-luleburgaz-evrensekiz-goleti/",
+        "inSitemap": true,
+        "liveSha": "f5db71c2b3da568a559e2c39f62ddb669730d45e",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "bursa-harmancik-karaca-goleti",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/bursa-harmancik-karaca-goleti/",
+        "inSitemap": true,
+        "liveSha": "f5db71c2b3da568a559e2c39f62ddb669730d45e",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "ulusal-usak-kucukler-baraj-golu",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ulusal-usak-kucukler-baraj-golu/",
+        "inSitemap": false,
+        "liveSha": "f5db71c2b3da568a559e2c39f62ddb669730d45e",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-usak-dumenler-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-dumenler-goleti/",
+        "inSitemap": false,
+        "liveSha": "f5db71c2b3da568a559e2c39f62ddb669730d45e",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ulusal-usak-ahmetler-baraj-golu",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ulusal-usak-ahmetler-baraj-golu/",
+        "inSitemap": false,
+        "liveSha": "f5db71c2b3da568a559e2c39f62ddb669730d45e",
+        "qualityGrade": "C"
+      }
+    ]
   }
 }
