@@ -1,0 +1,177 @@
+{
+  "program": "istanbul-radius-quality-v2",
+  "date": "2026-12-16",
+  "timezone": "Europe/Istanbul",
+  "baselineFile": ".github/automation-state/olta-growth-baseline-2026-12-16.json",
+  "baselineMainSha": "73e5db565d0b3d8fd30418e4fc33e3a19f84eed1",
+  "startingLiveSha": "73e5db565d0b3d8fd30418e4fc33e3a19f84eed1",
+  "scopePhase": "Türkiye",
+  "searchRadiusKm": 760,
+  "istanbulExhaustedEvidence": "760 km Türkiye kapsamı korundu; yakına geri dönüldü. Evrensekiz 132,755 km ve Karaca 154,076 km belediye izin/rekreasyon kaydı; Mamuca/Sarısungur, Yamula, Karaçepiş, Küçükboğaz, Zeytinbeli, Kumcağız, Cebeci, Topuk, Eşen ve Musaözü mükerrer. Kuğulu parkta endemik koruma ve sürekli olta izni eksik. Şamlı ve eski kuyruklar açık. Yeni iki su ayrı. Karaca dolusavak çalışma alanı hariç.",
+  "indexReleaseCap": 4,
+  "newRouteSlugs": [
+    "kirklareli-luleburgaz-evrensekiz-goleti",
+    "bursa-harmancik-karaca-goleti"
+  ],
+  "promotionSlugs": [
+    "ulusal-usak-kucukler-baraj-golu",
+    "ankara-500km-usak-dumenler-goleti",
+    "ulusal-usak-ahmetler-baraj-golu"
+  ],
+  "indexReleaseSlugs": [
+    "kirklareli-luleburgaz-evrensekiz-goleti",
+    "bursa-harmancik-karaca-goleti"
+  ],
+  "maintenanceOnlySlugs": [],
+  "eligibleReviewedSlugs": [
+    "ulusal-usak-kucukler-baraj-golu",
+    "ankara-500km-usak-dumenler-goleti",
+    "ulusal-usak-ahmetler-baraj-golu"
+  ],
+  "candidateQueue": ".github/automation-state/olta-avlak-candidates-2026-12-16.json",
+  "catchup": {
+    "newPagesOutstandingAtStart": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 2,
+      "2026-12-08": 2,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-11": 2
+    },
+    "dailyTargetSlugs": [
+      "kirklareli-luleburgaz-evrensekiz-goleti",
+      "bursa-harmancik-karaca-goleti"
+    ],
+    "plannedCatchup": [],
+    "completedCatchup": [],
+    "newPagesOutstandingAfterPublication": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 2,
+      "2026-12-08": 2,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-11": 2
+    },
+    "reason": "Önceki açık 24 teslim korunur; 16 Aralık iki yeni rota."
+  },
+  "decisions": [
+    {
+      "slug": "kirklareli-luleburgaz-evrensekiz-goleti",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 132.755,
+      "identityAndSpecies": "Evrensekiz Belediyesi, Kavakdere mevkiindeki mesire göletine aynalı sazan larvası bırakıldığını ve yalnız olta balıkçılığına izin verildiğini bildiriyor. Tarihsel salım güncel av bolluğunu göstermez.",
+      "access": "Evrensekiz beldesinden belediyenin piknik ve mesire alanı yaklaşımını kullanın. Özel parsel, tarım alanı ve set çevresi dışarıda kalır.",
+      "law": "6/2 Tebliği ve 2025/12 ile 2026/26 değişiklikleri geçerlidir. Sazan için dönem, 40 cm asgari boy, günlük miktar ve olta sınırlamalarına uyun. İçme suyu alma noktasına 300 m, su ürünleri yetiştiricilik tesisi sınırına 100 m yaklaşmayın. Yerel levha, kapalı alan ve görevli talimatı önceliklidir.",
+      "sources": [
+        "https://evrensekiz.bel.tr/evrensekiz-hakkinda",
+        "https://webdosya.csb.gov.tr/db/scd/icerikler/mer-c-ergene-typ-son-20250521141747.pdf#page=57",
+        "https://yandex.com.tr/maps/104752/luleburgaz/geo/evrensekiz_goleti/2525110748/",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "bursa-harmancik-karaca-goleti",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 154.076,
+      "identityAndSpecies": "Karaca (Karacaköy) sulama göleti, Harmancık Belediyesi tarafından balık tutma ve piknik alanı olarak tanıtılmaktadır. Tojo’nun 2026 tarihli derlemesi 2023 ve 2024 aynalı sazan salımlarını bildirir; asıl ilçe brifingi ayrıca incelenemedi, güncel stok sonucu değildir.",
+      "access": "Karaca Mahallesi yönündeki genel ziyaretçi yaklaşımını kullanın. BUSKİ’nin 2026 dolusavak onarım kaydı nedeniyle çalışma alanı, set ve kapalı kesimlere kesinlikle girmeyin; izinli açık ziyaretçi kıyısı dışındaysa avlanmayın.",
+      "law": "6/2 Tebliği ve 2025/12 ile 2026/26 değişiklikleri geçerlidir. Sazan için dönem, 40 cm asgari boy, günlük miktar ve olta sınırlamalarına uyun. İçme suyu alma noktasına 300 m, su ürünleri yetiştiricilik tesisi sınırına 100 m yaklaşmayın. Yerel levha, kapalı alan ve görevli talimatı önceliklidir.",
+      "sources": [
+        "https://tojo.tr/tr/bursa/harmancik/karaca-goleti/",
+        "https://www.harmancik.bel.tr/bursa-harmancik-ilcesinde-gezilecek-yerler/",
+        "https://www.harmancik.gov.tr/karaca-goleti",
+        "https://webdosya.csb.gov.tr/db/ced/icerikler/bursa_-cdr2021-20230215130819.pdf#page=41",
+        "https://www.scribd.com/document/1075953491/Yangin-Eylem-Plani-2025",
+        "https://www.buski.gov.tr/gunluk-calisma-detay/0/28-08-2026",
+        "https://bursa.tarimorman.gov.tr/Sayfalar/AlbumDetay.aspx?OgeId=6094",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "ulusal-usak-kucukler-baraj-golu",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 244.049,
+      "identityAndSpecies": "Küçükler Barajı: Zafer Kalkınma Ajansı saha envanteri sazan ve gümüşi havuz balığı kaydı verir. Geçmiş saha verisi güncel stok garantisi değildir.",
+      "access": "İçme suyu havzası olduğu için üretime kapalı; içme suyu alma alanı ve havza koruma sınırları doğrulanmadı. Kamusal olta kıyısı teyit edilmeden av planı yapılmamalıdır.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri; yerel kısıtlar, işletme ve koruma alanları ayrıca teyit edilmelidir. İçme suyu havzası olduğu için üretime kapalı; içme suyu alma alanı ve havza koruma sınırları doğrulanmadı.",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=149",
+        "https://webdosya.csb.gov.tr/db/scd/icerikler/ged-z-nhyp-scd-raporu-20190808111349.pdf#page=70",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "ankara-500km-usak-dumenler-goleti",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 251.318,
+      "identityAndSpecies": "Dümenler Göleti: Zafer Kalkınma Ajansı saha envanteri sazan ve gümüşi havuz balığı kaydı verir. Geçmiş saha verisi güncel stok garantisi değildir.",
+      "access": "2018 tarihli kiralama bildirimi var; güncel av hakkı doğrulanmadı. Kamusal olta kıyısı teyit edilmeden av planı yapılmamalıdır.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri; yerel kısıtlar, işletme ve koruma alanları ayrıca teyit edilmelidir. 2018 tarihli kiralama bildirimi var; güncel av hakkı doğrulanmadı.",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=139",
+        "https://usak.ktb.gov.tr/TR-75315/mesire-yerleri.html",
+        "https://haber.suforumu.com/usak-ili-icin-su-urunleri-avlanma-zamanlari-ve-uyulmasi-gereken-kurallar/",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "ulusal-usak-ahmetler-baraj-golu",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 289.014,
+      "identityAndSpecies": "Ahmetler Göleti: Zafer Kalkınma Ajansı saha envanteri sazan ve gümüşi havuz balığı kaydı verir. Geçmiş saha verisi güncel stok garantisi değildir.",
+      "access": "Sulama kotu değişir; işletme ve kamusal olta kıyısı doğrulanmadı. Kamusal olta kıyısı teyit edilmeden av planı yapılmamalıdır.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri; yerel kısıtlar, işletme ve koruma alanları ayrıca teyit edilmelidir. Sulama kotu değişir; işletme ve kamusal olta kıyısı doğrulanmadı.",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=153",
+        "https://esme.gov.tr/ilce-tarim-mudurlugu",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    }
+  ],
+  "publication": {
+    "verified": false,
+    "productionStatus": "pending",
+    "newRoutesPublished": 0,
+    "actualConfidencePromotions": 0,
+    "existingRoutesReleased": 0,
+    "indexReleases": 0,
+    "pages": []
+  }
+}

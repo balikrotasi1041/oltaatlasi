@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-16",
+  "center": {
+    "lat": 41.0082,
+    "lng": 28.9784
+  },
+  "previousRadiusKm": 760,
+  "currentRadiusKm": 760,
+  "dailyNewResearchRadiusKm": 154.076,
+  "phase": "Türkiye",
+  "coverage": "760 km Türkiye kapsamı korundu; yakına geri dönüldü. Evrensekiz 132,755 km ve Karaca 154,076 km belediye izin/rekreasyon kaydı; Mamuca/Sarısungur, Yamula, Karaçepiş, Küçükboğaz, Zeytinbeli, Kumcağız, Cebeci, Topuk, Eşen ve Musaözü mükerrer. Kuğulu parkta endemik koruma ve sürekli olta izni eksik. Şamlı ve eski kuyruklar açık. Yeni iki su ayrı. Karaca dolusavak çalışma alanı hariç.",
+  "newRouteQueue": [
+    {
+      "slug": "kirklareli-luleburgaz-evrensekiz-goleti",
+      "name": "Evrensekiz Göleti",
+      "distanceKmFromIstanbulCenter": 132.755,
+      "grade": "C+",
+      "plannedIndexing": "index",
+      "sources": [
+        "https://evrensekiz.bel.tr/evrensekiz-hakkinda",
+        "https://webdosya.csb.gov.tr/db/scd/icerikler/mer-c-ergene-typ-son-20250521141747.pdf#page=57",
+        "https://yandex.com.tr/maps/104752/luleburgaz/geo/evrensekiz_goleti/2525110748/",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ],
+      "decision": "ready_for_pr",
+      "liveVerified": false
+    },
+    {
+      "slug": "bursa-harmancik-karaca-goleti",
+      "name": "Harmancık Karaca Göleti",
+      "distanceKmFromIstanbulCenter": 154.076,
+      "grade": "C+",
+      "plannedIndexing": "index",
+      "sources": [
+        "https://tojo.tr/tr/bursa/harmancik/karaca-goleti/",
+        "https://www.harmancik.bel.tr/bursa-harmancik-ilcesinde-gezilecek-yerler/",
+        "https://www.harmancik.gov.tr/karaca-goleti",
+        "https://webdosya.csb.gov.tr/db/ced/icerikler/bursa_-cdr2021-20230215130819.pdf#page=41",
+        "https://www.scribd.com/document/1075953491/Yangin-Eylem-Plani-2025",
+        "https://www.buski.gov.tr/gunluk-calisma-detay/0/28-08-2026",
+        "https://bursa.tarimorman.gov.tr/Sayfalar/AlbumDetay.aspx?OgeId=6094",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ],
+      "decision": "ready_for_pr",
+      "liveVerified": false
+    }
+  ],
+  "promotionQueue": [
+    {
+      "slug": "ulusal-usak-kucukler-baraj-golu",
+      "before": "D",
+      "after": "C",
+      "indexing": "hold",
+      "decision": "promotion_ready_hold",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=149",
+        "https://webdosya.csb.gov.tr/db/scd/icerikler/ged-z-nhyp-scd-raporu-20190808111349.pdf#page=70",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ],
+      "liveVerified": false
+    },
+    {
+      "slug": "ankara-500km-usak-dumenler-goleti",
+      "before": "D",
+      "after": "C",
+      "indexing": "hold",
+      "decision": "promotion_ready_hold",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=139",
+        "https://usak.ktb.gov.tr/TR-75315/mesire-yerleri.html",
+        "https://haber.suforumu.com/usak-ili-icin-su-urunleri-avlanma-zamanlari-ve-uyulmasi-gereken-kurallar/",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ],
+      "liveVerified": false
+    },
+    {
+      "slug": "ulusal-usak-ahmetler-baraj-golu",
+      "before": "D",
+      "after": "C",
+      "indexing": "hold",
+      "decision": "promotion_ready_hold",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=153",
+        "https://esme.gov.tr/ilce-tarim-mudurlugu",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ],
+      "liveVerified": false
+    }
+  ],
+  "indexReleaseQueue": {
+    "cap": 4,
+    "planned": [
+      "kirklareli-luleburgaz-evrensekiz-goleti",
+      "bursa-harmancik-karaca-goleti"
+    ],
+    "status": "2 yeni öncelikli; kalan iki salım için kanıtlı uygun HOLD ayrıca değerlendirilecek."
+  },
+  "publication": {
+    "verified": false,
+    "productionStatus": "pending",
+    "newRoutesPublished": 0,
+    "actualConfidencePromotions": 0,
+    "existingRoutesReleased": 0,
+    "indexReleases": 0,
+    "pages": []
+  }
+}
