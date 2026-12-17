@@ -40,6 +40,14 @@
         "limit": 30,
         "period": 60
       }
+    },
+    {
+      "name": "ADMIN_RATE_LIMITER",
+      "namespace_id": "2026121701",
+      "simple": {
+        "limit": 60,
+        "period": 60
+      }
     }
   ],
   "assets": {

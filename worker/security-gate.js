@@ -1,3 +1,6 @@
+import { applySecurityHeaders } from "./security-router.js";
+import { incidentBlock, isConfigProbe } from "./incident-guard.js";
+import { adminAccessFailure } from "./index.js";
 import appWorker from "./yandex-metrica-router.js";
 import { handleWeatherRequest } from "./weather-service.js";
 import { NOINDEX_PATHS } from "./index-policy-routes.js";
@@ -34,7 +37,7 @@ const SENSITIVE_SCAN_PATTERNS = [
   /^\/(?:horizon\/api(?:\/|$)|rest\/executions(?:\/|$)|webhook-waiting(?:\/|$)|v1\.40\/swarm(?:\/|$))/i,
 ];
 
-const VERIFIED_BOT_HINTS = [
+const SEARCH_AGENT_HINTS = [
   "googlebot",
   "bingbot",
   "oai-searchbot",
@@ -45,12 +48,12 @@ const VERIFIED_BOT_HINTS = [
 
 const securityResponse = (status, extraHeaders = {}) => new Response(null, {
   status,
-  headers: {
+  headers: applySecurityHeaders(new Headers({
     "Cache-Control": "private, no-store",
     "X-Content-Type-Options": "nosniff",
     "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
     ...extraHeaders,
-  },
+  })),
 });
 
 const rateLimitedResponse = (policy) => securityResponse(429, {
@@ -62,9 +65,12 @@ const enforceRateLimit = async (binding, key, policy) => {
   if (!binding?.limit || !key) return null;
   try {
     const { success } = await binding.limit({ key });
-    return success ? null : rateLimitedResponse(policy);
+    if (success) return null;
+    console.log({ event: "olta-rate-limit", policy, status: 429 });
+    return rateLimitedResponse(policy);
   } catch {
-    // Güvenlik bağı geçici olarak kullanılamazsa siteyi kapatmak yerine fail-open davran.
+    // Downstream authentication and sensitive-path denials still apply.
+    console.warn({ event: "olta-limiter-unavailable", policy });
     return null;
   }
 };
@@ -83,13 +89,15 @@ const normalizedProbePath = (pathname) => {
   }
   return value.replace(/\\/g, "/").replace(/\/{2,}/g, "/");
 };
-const isSensitiveScanPath = (pathname) => {
-  const normalized = normalizedProbePath(pathname);
+const isSensitiveScanPath = (normalized) => {
   return SENSITIVE_SCAN_PATTERNS.some((pattern) => pattern.test(normalized));
 };
+// No UA-only exemption. Missing bot metadata means the regular contact limit applies.
+const isVerifiedBot = (request) => request.cf?.botManagement?.verifiedBot === true;
 const isSearchCrawler = (request) => {
+  if (!isVerifiedBot(request)) return false;
   const ua = String(request.headers.get("user-agent") || "").toLocaleLowerCase("en-US");
-  return VERIFIED_BOT_HINTS.some((hint) => ua.includes(hint));
+  return SEARCH_AGENT_HINTS.some((hint) => ua.includes(hint));
 };
 const normalizedIndexPath = (pathname) => pathname.endsWith("/") ? pathname : `${pathname}/`;
 const applyIndexPolicyHeaders = (response, pathname) => {
@@ -104,12 +112,17 @@ export default {
     const ip = clientIp(request);
     if (BLOCKED_IPS.has(ip)) return securityResponse(403);
 
+    const url = new URL(request.url);
+    const path = normalizedProbePath(url.pathname);
+    if (PRIMARY_HOSTS.has(url.hostname) && !isVerifiedBot(request) &&
+        await incidentBlock(ip, path, env, ctx)) return securityResponse(403);
+    if (isConfigProbe(path)) return securityResponse(403);
+
     if (THROTTLED_IPS.has(ip)) {
       const throttled = await enforceRateLimit(env?.SUSPICIOUS_RATE_LIMITER, `suspect:${ip}`, "suspicious-crawler");
       if (throttled) return throttled;
     }
 
-    const url = new URL(request.url);
     if (PRIMARY_HOSTS.has(url.hostname) && url.protocol === "http:") {
       url.protocol = "https:";
       url.port = "";
@@ -117,7 +130,21 @@ export default {
     }
 
     if (request.method === "TRACE") return securityResponse(405);
-    if (isSensitiveScanPath(url.pathname)) {
+    if (/^\/admin(?:\/|$)/i.test(path)) {
+      // Check before comparing credentials. Once the budget is spent, all
+      // guesses receive the same response, even if a credential is correct.
+      if (ip) {
+        const limited = await enforceRateLimit(env.ADMIN_RATE_LIMITER, "admin:" + ip, "admin-auth");
+        if (limited) return limited;
+      }
+      const denied = adminAccessFailure(request, env);
+      if (denied) {
+        applySecurityHeaders(denied.headers);
+        denied.headers.set("X-Robots-Tag", "noindex, nofollow, noarchive, nosnippet");
+        return denied;
+      }
+    }
+    if (isSensitiveScanPath(path)) {
       const throttled = await enforceRateLimit(env?.SUSPICIOUS_RATE_LIMITER, ip ? `probe:${ip}` : "", "exploit-path-probe");
       if (throttled) return throttled;
       return securityResponse(404);
@@ -129,7 +156,7 @@ export default {
       return handleWeatherRequest(request, ctx);
     }
 
-    if (url.pathname === "/iletisim/" && request.method === "GET" && !isSearchCrawler(request)) {
+    if (/^\/iletisim(?:\/|\/index\.html|\.html)?$/.test(path) && ["GET", "HEAD"].includes(request.method) && !isSearchCrawler(request)) {
       const throttled = await enforceRateLimit(env?.CONTACT_RATE_LIMITER, ip ? `contact:${ip}` : "", "contact-page");
       if (throttled) return throttled;
     }

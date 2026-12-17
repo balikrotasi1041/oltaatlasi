@@ -31,6 +31,11 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         </div>
       </section>
 
+      <section class="panel" aria-labelledby="limits-title">
+        <div class="panel-head"><div><p class="eyebrow dark">HTTP 429</p><h2 id="limits-title">Hız sınırına takılan sayfalar</h2><p id="limits-status">Veriler yükleniyor…</p></div></div>
+        <div id="limits" class="data-list"></div>
+      </section>
+
       <section class="panel" aria-labelledby="security-title">
         <div class="panel-head"><div><p class="eyebrow dark">Cloudflare Security Events</p><h2 id="security-title">IP ve güvenlik olayları</h2><p id="security-status">Veriler yükleniyor…</p></div></div>
         <div class="grid">
@@ -80,6 +85,8 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
       if (Number(summary.fivexxRequests || 0) > 0) appendWarning("5xx yanıtları görüldü. Bunlar sunucu tarafı sorun işareti olabileceği için rota bazında ayrıca incelenmeli.");
     };
     const load = async () => {
+      if (period) period.disabled = true;
+      setText("#limits-status", "Veriler yükleniyor…");
       const days = period?.value || "1"; if (refresh) refresh.disabled = true; show(errorBox, ""); show(warningBox, ""); setText("#status", "Cloudflare verileri yükleniyor…"); setText("#security-status", "Security Events yükleniyor…");
       try {
         const response = await fetch(`/admin/api/traffic-diagnostics?days=${encodeURIComponent(days)}`, { credentials: "same-origin", headers: { Accept: "application/json" } });
@@ -89,11 +96,20 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         renderCategories(payload.traffic?.categories || []);
         renderRows("#agents", (payload.traffic?.topAgents || []).slice(0, 20), (row) => `${row.classification} · ${row.country}`, (row) => truncate(row.userAgent), (row) => nf.format(row.requests || 0));
         renderRows("#routes", (payload.traffic?.topRoutes || []).slice(0, 20), (row) => truncate(row.path, 70), (row) => `${row.classification} · ${row.country} · HTTP ${row.status || "?"}`, (row) => nf.format(row.requests || 0));
+        setText("#limits-status", `${nf.format(summary.limitedRequests || 0)} yanıt · En çok 429 dönen 15 yol`);
+        renderRows("#limits", (payload.traffic?.rateLimitedPaths || []).slice(0, 15),
+          (row) => truncate(row.path, 100), () => "HTTP 429", (row) => nf.format(row.requests || 0));
+        if (payload.traffic?.groupsCapped) appendWarning("En az bir günlük HTTP grubu liste sınırına ulaştı. Yol ve istemci sıralamaları kısmi olabilir.");
         const browserShareText = summary.classifiedRequests ? ` · tarayıcı benzeri ${pf.format(Number(summary.browserLikeShare || 0))}` : "";
         const errorShareText = summary.totalStatusRequests ? ` · 4xx ${pf.format(Number(summary.fourxxShare || 0))}` : "";
-        setText("#status", `${payload.range?.days === 1 ? "Son 24 saat" : `Son ${payload.range?.days || days} gün`} · ${payload.traffic?.sampled ? "örneklenmiş veri" : "tam veri"}${browserShareText}${errorShareText}`);
+        setText("#status", `${payload.range?.days === 1 ? "Son 24 saat" : `Son ${payload.range?.days || days} gün`} · ${payload.traffic?.sampled ? "örneklenmiş veri" : "HTTP istekleri"}${browserShareText}${errorShareText}`);
         if (payload.security?.available) {
-          setText("#security-status", `${nf.format(payload.security.eventCount || 0)} güvenlik olayı`);
+          const { eventCount, covered, intervals, missing, capped } = payload.security;
+          const partial = missing.length || capped.length;
+          setText("#security-status", `${nf.format(eventCount)} güvenlik olayı · ${covered}/${intervals} gün${partial ? " · Kısmi veri" : ""}`);
+          const starts = (ranges) => ranges.map(({ start }) => new Date(start).toLocaleString("tr-TR", { timeZone: "Europe/Istanbul" })).join(", ");
+          if (missing.length) appendWarning(`Veri alınamayan 24 saatlik dilimlerin başlangıcı (TSİ) ${starts(missing)}.`);
+          if (capped.length) appendWarning(`500 olay sınırına ulaşan dilimlerin başlangıcı (TSİ) ${starts(capped)}. Bazı olaylar listede görünmeyebilir.`);
           renderRows("#ips", (payload.security.topIps || []).slice(0, 25), (row) => row.ip || "unknown", (row) => `ASN ${row.asn || "?"} · ${row.country || "Unknown"} · ${row.classification || "Tanımsız"} · ${Object.entries(row.actions || {}).map(([k,v]) => `${k}:${v}`).join(" ")}`, (row) => nf.format(row.requests || 0));
           renderRows("#actions", payload.security.actions || [], (row) => row.action || "unknown", () => "Security Events aksiyonu", (row) => nf.format(row.requests || 0));
           renderRows("#events", (payload.security.recentEvents || []).slice(0, 30), (row) => `${row.ip || "unknown"} · ${row.action || "unknown"}`, (row) => `${row.datetime || ""} · ASN ${row.asn || "?"} · ${row.country || "Unknown"} · ${truncate(row.path || "/", 55)} · ${row.classification || "Tanımsız"}`, (row) => row.source || "");
@@ -104,8 +120,11 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         }
         const notes = document.querySelector("#notes"); if (notes) { notes.replaceChildren(); (payload.notes || []).forEach((text) => { const li = document.createElement("li"); li.textContent = text; notes.appendChild(li); }); }
       } catch (error) {
+        setText("#limits-status", "Hız sınırı verileri alınamadı.");
+        setText("#notes", "");
+        renderRows("#limits", [], () => "", () => "", () => "");
         show(errorBox, error instanceof Error ? error.message : "Bilinmeyen trafik teşhisi hatası."); setText("#status", "Trafik teşhisi kullanılamıyor."); setText("#security-status", "Security Events kullanılamıyor."); renderSummary({}); renderCategories([]); ["#agents", "#routes", "#ips", "#actions", "#events"].forEach((selector) => renderRows(selector, [], () => "", () => "", () => ""));
-      } finally { if (refresh) refresh.disabled = false; }
+      } finally { if (refresh) refresh.disabled = false; if (period) period.disabled = false; }
     };
     period?.addEventListener("change", load); refresh?.addEventListener("click", load); load();
   </script>

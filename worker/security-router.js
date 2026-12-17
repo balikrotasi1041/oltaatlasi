@@ -28,7 +28,7 @@ const SENSITIVE_PROBE_PATTERNS = [
 ];
 
 const SECURITY_POLICY_HEADER = "x-olta-security-policy";
-const SECURITY_POLICY_VALUE = "ip-blocklist-probe-guard-browser-headers-rate-limit-and-404-v8";
+const SECURITY_POLICY_VALUE = "ip-blocklist-probe-guard-browser-headers-rate-limit-and-404-v9";
 const CONTENT_SECURITY_POLICY = "base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests";
 const HASHED_ASSET_PATTERN = /^\/_astro\//;
 const IMAGE_ASSET_PATTERN = /^\/images\//;
@@ -47,7 +47,7 @@ const browserCachePolicy = (pathname) => {
   return "";
 };
 
-const applySecurityHeaders = (headers) => {
+export const applySecurityHeaders = (headers) => {
   headers.set(SECURITY_POLICY_HEADER, SECURITY_POLICY_VALUE);
   headers.set("strict-transport-security", "max-age=31536000; includeSubDomains");
   headers.set("content-security-policy", CONTENT_SECURITY_POLICY);
