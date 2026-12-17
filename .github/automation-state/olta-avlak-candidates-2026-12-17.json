@@ -26,8 +26,8 @@
         "https://rize.tarimorman.gov.tr/Duyuru/311/",
         "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
       ],
-      "decision": "ready_for_pr",
-      "liveVerified": false
+      "decision": "live_index",
+      "liveVerified": true
     },
     {
       "slug": "izmir-aliaga-agapark-plaji",
@@ -45,8 +45,8 @@
         "https://rize.tarimorman.gov.tr/Duyuru/311/",
         "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
       ],
-      "decision": "ready_for_pr",
-      "liveVerified": false
+      "decision": "live_index",
+      "liveVerified": true
     }
   ],
   "promotionQueue": [
@@ -55,7 +55,7 @@
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_ready_hold",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=90",
         "https://arastirma.tarimorman.gov.tr/sarem/Belgeler/PdfDosyalar/U%C5%9Fak%20%C4%B0li%20Bal%C4%B1k%20Faunas%C4%B1.pdf#page=18",
@@ -63,14 +63,14 @@
         "https://rize.tarimorman.gov.tr/Duyuru/311/",
         "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
       ],
-      "liveVerified": false
+      "liveVerified": true
     },
     {
       "slug": "ankara-500km-usak-karaahmetli-goleti",
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_ready_hold",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://www.usakport.com.tr/usakta-binlerce-balik-olu-olarak-karaya-vurdu",
         "https://www.esme.gov.tr/goletler/",
@@ -78,14 +78,14 @@
         "https://rize.tarimorman.gov.tr/Duyuru/311/",
         "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
       ],
-      "liveVerified": false
+      "liveVerified": true
     },
     {
       "slug": "ulusal-usak-guneykoy-baraj-golu",
       "before": "D",
       "after": "C",
       "indexing": "hold",
-      "decision": "promotion_ready_hold",
+      "decision": "promotion_live_hold",
       "sources": [
         "https://webdosya.csb.gov.tr/db/ced/icerikler/usak_icdr-2023-20240909145702.pdf#page=199",
         "https://www.esme.gov.tr/goletler",
@@ -94,7 +94,7 @@
         "https://rize.tarimorman.gov.tr/Duyuru/311/",
         "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
       ],
-      "liveVerified": false
+      "liveVerified": true
     }
   ],
   "indexReleaseQueue": {
@@ -103,15 +103,72 @@
       "balikesir-bigadic-millet-bahcesi-goletleri",
       "izmir-aliaga-agapark-plaji"
     ],
-    "status": "2 yeni öncelikli; kalan iki salım için kanıtlı uygun HOLD ayrıca değerlendirilecek."
+    "status": "Perşembe 2/4 ortak kota kullanıldı. İki yeni avlak canlı doğrulandı; üç HOLD erişim şartları eksik."
   },
   "publication": {
-    "verified": false,
-    "productionStatus": "pending",
-    "newRoutesPublished": 0,
-    "actualConfidencePromotions": 0,
+    "verified": true,
+    "productionStatus": "success",
+    "newRoutesPublished": 2,
+    "actualConfidencePromotions": 3,
     "existingRoutesReleased": 0,
-    "indexReleases": 0,
-    "pages": []
+    "indexReleases": 2,
+    "mergedMainSha": "a6eb9e852230e89ee9609b3d19b355ba7fa74c94",
+    "liveSha": "a6eb9e852230e89ee9609b3d19b355ba7fa74c94",
+    "pr": "https://github.com/balikrotasi1041/oltaatlasi/pull/250",
+    "ciRunId": 50135293069,
+    "productionRunId": 50135590011,
+    "verifiedAt": "2026-12-17T22:16:52+03:00",
+    "pages": [
+      {
+        "slug": "balikesir-bigadic-millet-bahcesi-goletleri",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/balikesir-bigadic-millet-bahcesi-goletleri/",
+        "inSitemap": true,
+        "liveSha": "a6eb9e852230e89ee9609b3d19b355ba7fa74c94",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "izmir-aliaga-agapark-plaji",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/izmir-aliaga-agapark-plaji/",
+        "inSitemap": true,
+        "liveSha": "a6eb9e852230e89ee9609b3d19b355ba7fa74c94",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "ankara-500km-usak-banaz-cayi",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-banaz-cayi/",
+        "inSitemap": false,
+        "liveSha": "a6eb9e852230e89ee9609b3d19b355ba7fa74c94",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ankara-500km-usak-karaahmetli-goleti",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-500km-usak-karaahmetli-goleti/",
+        "inSitemap": false,
+        "liveSha": "a6eb9e852230e89ee9609b3d19b355ba7fa74c94",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ulusal-usak-guneykoy-baraj-golu",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ulusal-usak-guneykoy-baraj-golu/",
+        "inSitemap": false,
+        "liveSha": "a6eb9e852230e89ee9609b3d19b355ba7fa74c94",
+        "qualityGrade": "C"
+      }
+    ]
   }
 }
