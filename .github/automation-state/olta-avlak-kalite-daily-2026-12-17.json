@@ -1,0 +1,177 @@
+{
+  "program": "istanbul-radius-quality-v2",
+  "date": "2026-12-17",
+  "timezone": "Europe/Istanbul",
+  "baselineFile": ".github/automation-state/olta-growth-baseline-2026-12-17.json",
+  "baselineMainSha": "ef198e4a168f8c748990aeaaa513751166ec63cd",
+  "startingLiveSha": "ef198e4a168f8c748990aeaaa513751166ec63cd",
+  "scopePhase": "Türkiye",
+  "searchRadiusKm": 760,
+  "istanbulExhaustedEvidence": "760 km kapsam korunuyor. Yakın Şamlı için güncel yenileme ve kamusal olta erişimi eksik. Mamuca, Yamula, Değirmendere, Uzunkum, Karaçepiş mevcut. Bigadiç Millet Bahçesi ve Ağapark farklı kamusal rekreasyon alanları; rota özelinde tür kanıtı ve resmi olta etkinlikleri bulundu.",
+  "indexReleaseCap": 4,
+  "newRouteSlugs": [
+    "balikesir-bigadic-millet-bahcesi-goletleri",
+    "izmir-aliaga-agapark-plaji"
+  ],
+  "promotionSlugs": [
+    "ankara-500km-usak-banaz-cayi",
+    "ankara-500km-usak-karaahmetli-goleti",
+    "ulusal-usak-guneykoy-baraj-golu"
+  ],
+  "indexReleaseSlugs": [
+    "balikesir-bigadic-millet-bahcesi-goletleri",
+    "izmir-aliaga-agapark-plaji"
+  ],
+  "maintenanceOnlySlugs": [],
+  "eligibleReviewedSlugs": [
+    "ankara-500km-usak-banaz-cayi",
+    "ankara-500km-usak-karaahmetli-goleti",
+    "ulusal-usak-guneykoy-baraj-golu"
+  ],
+  "candidateQueue": ".github/automation-state/olta-avlak-candidates-2026-12-17.json",
+  "catchup": {
+    "newPagesOutstandingAtStart": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 2,
+      "2026-12-08": 2,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-11": 2
+    },
+    "dailyTargetSlugs": [
+      "balikesir-bigadic-millet-bahcesi-goletleri",
+      "izmir-aliaga-agapark-plaji"
+    ],
+    "plannedCatchup": [],
+    "completedCatchup": [],
+    "newPagesOutstandingAfterPublication": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 2,
+      "2026-12-08": 2,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-11": 2
+    },
+    "reason": "Önceki açık 24 teslim korunur; 17 Aralık iki yeni rota."
+  },
+  "decisions": [
+    {
+      "slug": "balikesir-bigadic-millet-bahcesi-goletleri",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 191.739,
+      "identityAndSpecies": "2021 yılında Millet Bahçesindeki sekiz gölete pullu sazan yavrusu salındı; belediye 2022 faaliyet raporunda aynı alanda balık tutma yarışmasını kaydetti. Güncel stok garantisi yoktur.",
+      "access": "Abacı Mahallesi, Simav Çayı yanındaki kamusal millet bahçesi yaklaşımı. Parkın yalnız olta kullanımına izin verilen kıyısını kullanın; korkuluk ve çalışma alanlarına girmeyin.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri; yerel park kuralları, dönem, boy, miktar ve takım sınırları geçerlidir. Yalnız izinli kıyıda avlanın.",
+      "sources": [
+        "https://www.trthaber.com/haber/guncel/bigadicte-goletlere-balik-yavrusu-birakildi-600038.html",
+        "https://www.bigadic.bel.tr/uploads/faaliyet-raporlari/2022-yili-faaliyet-raporu.pdf#page=83",
+        "https://balikesir.tarimorman.gov.tr/Haber/734/Bigadicte-Balik-Tutma-Yarismasi-Duzenlendi",
+        "https://cmsapi.balikesir.bel.tr/Media/Media/Duyurular/4-Bigadi%C3%A7%20%28Merkez%29_5000_RN%C4%B0P_Plan_A%C3%A7%C4%B1klama_Raporu_202308081135.pdf#page=71",
+        "https://www.memleketimdijital.com/en/balikesir/bigadic/gezilecek-yerler/bigadic-millet-bahcesi",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "izmir-aliaga-agapark-plaji",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 296.013,
+      "identityAndSpecies": "Ağapark halk plajında 2026 belediye destekli at-çek turnuvası düzenlendi. 2023 tarihli yerel avcı paylaşımı mırmır avı beyanı içeriyor; video ayrıca incelenmedi.",
+      "access": "Aliağa Ağapark kamusal plaj yaklaşımı; yalnız işletmenin izin verdiği, yüzme ve koruma alanı dışındaki açık kıyı. Güzelhisar Deltası ve kuş cenneti rota dışıdır.",
+      "law": "6/2 Tebliği ve 2025/12 ile 2026/26 değişiklikleri geçerlidir. 1 Nisan–15 Kasım arasında işaretli yüzme alanlarında avcılık yasaktır. Güzelhisar Deltası, kuş cenneti, liman ve güvenlik alanları hariçtir; işletme uyarılarına uyun.",
+      "sources": [
+        "https://www.youtube.com/watch?v=OoVoshLMzGc",
+        "https://www.aliaga.bel.tr/haber/aliaga-da-at-cek-balik-avi-festivali-coskusu-yasandi/1669",
+        "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1623",
+        "https://www.e3s-conferences.org/articles/e3sconf/pdf/2024/67/e3sconf_sdea2024_03001.pdf#page=2",
+        "https://izmir.ktb.gov.tr/TR-459009/08062026-tarihli-aliaga-ilcesi-sportif-turizm-kurulu-karari.html",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "ankara-500km-usak-banaz-cayi",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 268.692,
+      "identityAndSpecies": "Banaz Çayı: Susuz Köyü kesiminde sazan ve tatlı su kefali saha kaydı. Geçmiş kayıt güncel stok garantisi değildir.",
+      "access": "Akarsu boyunca özel mülkiyet, tesis ve yerel av sınırı teyit edilmedi. Kamusal olta kıyısı teyit edilmeden av planı yapılmamalıdır.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri; yerel kısıtlar, işletme ve koruma alanları ayrıca teyit edilmelidir.",
+      "sources": [
+        "https://dokuman.zafer.gov.tr/uiassets/filemanagement/B%C4%B0LG%C4%B0BANKASI/usak/usak-afyon-su-urunleri-kapasitesinin-belirlenmesi.pdf#page=90",
+        "https://arastirma.tarimorman.gov.tr/sarem/Belgeler/PdfDosyalar/U%C5%9Fak%20%C4%B0li%20Bal%C4%B1k%20Faunas%C4%B1.pdf#page=18",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "ankara-500km-usak-karaahmetli-goleti",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 306.505,
+      "identityAndSpecies": "Karaahmetli Göleti: 2016 olayında sazan ve yayın balığı bildirildi; güncel stok ve su kalitesi belirsiz. Geçmiş kayıt güncel stok garantisi değildir.",
+      "access": "Geçmiş toplu balık ölümü nedeniyle güncel su kalitesi ve stok ayrıca doğrulanmalı. Kamusal olta kıyısı teyit edilmeden av planı yapılmamalıdır.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri; yerel kısıtlar, işletme ve koruma alanları ayrıca teyit edilmelidir.",
+      "sources": [
+        "https://www.usakport.com.tr/usakta-binlerce-balik-olu-olarak-karaya-vurdu",
+        "https://www.esme.gov.tr/goletler/",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "ulusal-usak-guneykoy-baraj-golu",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 291.347,
+      "identityAndSpecies": "Güneyköy Göleti: Güneyköy Göleti için 2008 Carassius gibelio tür kaydı. Geçmiş kayıt güncel stok garantisi değildir.",
+      "access": "İşletme ve kamusal olta kıyısı doğrulanmadı. Kamusal olta kıyısı teyit edilmeden av planı yapılmamalıdır.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri; yerel kısıtlar, işletme ve koruma alanları ayrıca teyit edilmelidir.",
+      "sources": [
+        "https://webdosya.csb.gov.tr/db/ced/icerikler/usak_icdr-2023-20240909145702.pdf#page=199",
+        "https://www.esme.gov.tr/goletler",
+        "https://www.researchgate.net/publication/317065766_Research_of_aquatic_Coleoptera_fauna_of_The_Inner_Western_Anatolia_Part_-_I_Adephaga",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    }
+  ],
+  "publication": {
+    "verified": false,
+    "productionStatus": "pending",
+    "newRoutesPublished": 0,
+    "actualConfidencePromotions": 0,
+    "existingRoutesReleased": 0,
+    "indexReleases": 0,
+    "pages": []
+  }
+}
