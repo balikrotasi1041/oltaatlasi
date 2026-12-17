@@ -32,7 +32,9 @@ const graphql = async (token, query, variables) => {
   });
   const payload = await response.json();
   if (!response.ok || payload.errors?.length) throw new Error(payload.errors?.map((item) => item.message).join(" · ") || payload?.error || "Cloudflare GraphQL sorgusu başarısız oldu.");
-  return payload?.data?.viewer?.zones?.[0] || {};
+  const zone = payload?.data?.viewer?.zones?.[0];
+  if (!zone) throw new Error("Cloudflare alan adı için veri alınamadı.");
+  return zone;
 };
 
 const requestQuery = `query TrafficDiagnostics($zoneTag: string, $start: Time, $end: Time) {
@@ -43,6 +45,9 @@ const requestQuery = `query TrafficDiagnostics($zoneTag: string, $start: Time, $
     routes: httpRequestsAdaptiveGroups(limit: 500, orderBy: [count_DESC], filter: { datetime_geq: $start, datetime_lt: $end, requestSource: "eyeball" }) {
       count avg { sampleInterval } dimensions { userAgent clientRequestPath clientCountryName edgeResponseStatus }
     }
+    rateLimited: httpRequestsAdaptiveGroups(limit: 100, orderBy: [count_DESC], filter: { datetime_geq: $start, datetime_lt: $end, requestSource: "eyeball", edgeResponseStatus: 429 }) {
+      count avg { sampleInterval } dimensions { clientRequestPath }
+    }
     statuses: httpRequestsAdaptiveGroups(limit: 100, orderBy: [count_DESC], filter: { datetime_geq: $start, datetime_lt: $end, requestSource: "eyeball" }) {
       count avg { sampleInterval } dimensions { edgeResponseStatus }
     }
@@ -52,7 +57,7 @@ const requestQuery = `query TrafficDiagnostics($zoneTag: string, $start: Time, $
 const firewallQuery = `query SecurityDiagnostics($zoneTag: string, $filter: FirewallEventsAdaptiveFilter_InputObject) {
   viewer { zones(filter: { zoneTag: $zoneTag }) {
     firewallEventsAdaptive(filter: $filter, limit: 500, orderBy: [datetime_DESC]) {
-      action clientAsn clientCountryName clientIP clientRequestPath clientRequestQuery datetime source userAgent description
+      action clientAsn clientCountryName clientIp clientRequestPath datetime source userAgent description
     }
   } }
 }`;
@@ -67,6 +72,7 @@ const classifyAgent = (value = "") => {
   if (/gptbot|chatgpt-user|oai-searchbot/.test(ua)) return { key: "openai", label: "OpenAI crawler", kind: "ai" };
   if (/perplexitybot|perplexity-user/.test(ua)) return { key: "perplexity", label: "Perplexity crawler", kind: "ai" };
   if (/meta-externalagent|facebookexternalhit|meta-externalfetcher/.test(ua)) return { key: "meta", label: "Meta crawler", kind: "ai" };
+  if (/riverbot/.test(ua)) return { key: "riverbot", label: "RiverBot", kind: "ai" };
   if (/ahrefsbot|ahrefs/.test(ua)) return { key: "ahrefs", label: "Ahrefs", kind: "seo" };
   if (/semrushbot|semrush/.test(ua)) return { key: "semrush", label: "Semrush", kind: "seo" };
   if (/mj12bot|dotbot|petalbot|bytespider|yandexbot|duckduckbot|baiduspider/.test(ua)) return { key: "other-crawler", label: "Diğer crawler", kind: "crawler" };
@@ -91,8 +97,17 @@ const aggregateTraffic = (zones) => {
   const agentMap = new Map();
   const routeMap = new Map();
   const statusMap = new Map();
+  const limitedPaths = new Map();
+  let limitedRequests = 0;
+  let groupsCapped = false;
   let sampled = false;
   for (const zone of zones) {
+    groupsCapped ||= zone.agents?.length >= 500 || zone.routes?.length >= 500 || zone.rateLimited?.length >= 100;
+    for (const row of zone.rateLimited || []) {
+      sampled ||= Number(row.avg?.sampleInterval || 1) > 1;
+      const path = row.dimensions?.clientRequestPath || "/";
+      limitedPaths.set(path, (limitedPaths.get(path) || 0) + Math.round(Number(row.count || 0)));
+    }
     for (const row of zone.agents || []) {
       const requests = Math.round(Number(row.count || 0));
       sampled ||= Number(row.avg?.sampleInterval || 1) > 1;
@@ -120,6 +135,7 @@ const aggregateTraffic = (zones) => {
     for (const row of zone.statuses || []) {
       const requests = Math.round(Number(row.count || 0));
       sampled ||= Number(row.avg?.sampleInterval || 1) > 1;
+      if (Number(row.dimensions?.edgeResponseStatus) === 429) limitedRequests += requests;
       const bucket = statusBucket(row.dimensions?.edgeResponseStatus);
       statusMap.set(bucket, (statusMap.get(bucket) || 0) + requests);
     }
@@ -134,10 +150,14 @@ const aggregateTraffic = (zones) => {
   const fivexxRequests = statusMap.get("5xx") || 0;
   return {
     categories,
+    groupsCapped,
+    rateLimitedPaths: [...limitedPaths].map(([path, requests]) => ({ path, requests }))
+      .sort((a, b) => b.requests - a.requests).slice(0, 50),
     topAgents: [...agentMap.values()].sort((a, b) => b.requests - a.requests).slice(0, 100),
     topRoutes: [...routeMap.values()].sort((a, b) => b.requests - a.requests).slice(0, 100),
     summary: {
       classifiedRequests,
+      limitedRequests,
       browserLikeRequests,
       nonBrowserRequests,
       browserLikeShare: classifiedRequests ? browserLikeRequests / classifiedRequests : 0,
@@ -157,7 +177,7 @@ const aggregateSecurity = (events) => {
   const actionMap = new Map();
   for (const event of events) {
     const classification = classifyAgent(event.userAgent || "");
-    const key = event.clientIP || "unknown";
+    const key = event.clientIp || "unknown";
     const row = ipMap.get(key) || { ip: key, asn: event.clientAsn || null, country: event.clientCountryName || "Unknown", classification: classification.label, kind: classification.kind, userAgent: event.userAgent || "", requests: 0, actions: {}, paths: [], latestAt: event.datetime || null };
     row.requests += 1;
     row.actions[event.action || "unknown"] = (row.actions[event.action || "unknown"] || 0) + 1;
@@ -170,9 +190,36 @@ const aggregateSecurity = (events) => {
     eventCount: events.length,
     actions: [...actionMap.entries()].map(([action, requests]) => ({ action, requests })).sort((a, b) => b.requests - a.requests),
     topIps: [...ipMap.values()].sort((a, b) => b.requests - a.requests).slice(0, 100),
-    recentEvents: events.slice(0, 100).map((event) => ({ datetime: event.datetime, action: event.action, source: event.source, description: event.description || "", ip: event.clientIP, asn: event.clientAsn, country: event.clientCountryName, path: event.clientRequestPath, query: event.clientRequestQuery, userAgent: event.userAgent, classification: classifyAgent(event.userAgent || "").label })),
+    recentEvents: events.slice(0, 100).map((event) => ({ datetime: event.datetime, action: event.action, source: event.source, description: event.description || "", ip: event.clientIp, asn: event.clientAsn, country: event.clientCountryName, path: event.clientRequestPath, userAgent: event.userAgent, classification: classifyAgent(event.userAgent || "").label })),
   };
 };
+
+async function loadSecurity(token, zoneTag, ranges) {
+  const missing = [];
+  const capped = [];
+  const events = [];
+  // Half-open slices share boundaries without double-counting the same event.
+  for (const { start, end } of ranges) {
+    try {
+      const zone = await graphql(token, firewallQuery, {
+        zoneTag, filter: { datetime_geq: start, datetime_lt: end },
+      });
+      const batch = zone.firewallEventsAdaptive;
+      if (!Array.isArray(batch)) throw new Error("Security Events verisi eksik.");
+      if (batch.length >= 500) capped.push({ start, end });
+      events.push(...batch);
+    } catch {
+      missing.push({ start, end });
+    }
+  }
+  events.sort((a, b) => Date.parse(b.datetime) - Date.parse(a.datetime));
+  const available = missing.length < ranges.length;
+  return {
+    available, missing, capped, intervals: ranges.length, covered: ranges.length - missing.length,
+    ...(!available && { error: "Güvenlik verileri alınamadı. Cloudflare alan adı ve okuma izinlerini kontrol edin." }),
+    ...aggregateSecurity(events),
+  };
+}
 
 const makeRanges = (days) => {
   const end = Date.now();
@@ -190,26 +237,25 @@ const loadDiagnostics = async (request, env) => {
   const requestedDays = Number.parseInt(url.searchParams.get("days") || "1", 10);
   const days = [1, 7].includes(requestedDays) ? requestedDays : 1;
   const ranges = makeRanges(days);
-  const trafficZones = [];
-  for (const range of ranges) trafficZones.push(await graphql(token, requestQuery, { zoneTag: zoneId, start: range.start, end: range.end }));
-  let security;
-  try {
-    const range = ranges[ranges.length - 1];
-    const zone = await graphql(token, firewallQuery, { zoneTag: zoneId, filter: { datetime_geq: range.start, datetime_leq: range.end } });
-    security = { available: true, ...aggregateSecurity(zone.firewallEventsAdaptive || []) };
-  } catch (error) {
-    security = { available: false, error: error instanceof Error ? error.message : "Security Events sorgulanamadı.", eventCount: 0, actions: [], topIps: [], recentEvents: [] };
-  }
+  const loadTraffic = async () => {
+    const zones = [];
+    for (const range of ranges) {
+      zones.push(await graphql(token, requestQuery, { zoneTag: zoneId, start: range.start, end: range.end }));
+    }
+    return aggregateTraffic(zones);
+  };
+  const [traffic, security] = await Promise.all([loadTraffic(), loadSecurity(token, zoneId, ranges)]);
   return {
     connected: true,
     range: { days, start: ranges[0].start, end: ranges[ranges.length - 1].end },
-    traffic: aggregateTraffic(trafficZones),
+    traffic,
     security,
     notes: [
       "HTTP trafik sınıflandırması User-Agent imzasına dayanır; User-Agent taklit edilebilir.",
       "Tarayıcı benzeri istek sayısı gerçek kişi veya oturum sayısı değildir; bot filtreli GA/Search Console verileriyle birlikte yorumlanmalıdır.",
       "4xx oranı bot, script ve tarayıcıların var olmayan ya da korumalı adresleri taramasından yükselebilir; üst rota tablosunda HTTP durumu ve trafik sınıfı birlikte kontrol edilmelidir.",
-      "Security Events yalnız güvenlik ürünlerinin kaydettiği olayları içerir; bütün HTTP isteklerinin ham IP günlüğü değildir.",
+      "Security Events yalnızca güvenlik ürünlerinin kaydettiği olayları içerir. Cloudflare veriyi örnekleyebilir. Her 24 saat için en fazla 500 olay alınır.",
+      "HTTP 429 listesi her 24 saatin en yoğun 100 yolundan hesaplanır. Workers Logs içinde olta-rate-limit olaylarının policy alanı hangi kuralın çalıştığını gösterir.",
       "IP sahipliği için ASN/IP verileri açık kaynak WHOIS/RDAP ile ayrıca doğrulanmalıdır."
     ],
     fetchedAt: new Date().toISOString(),

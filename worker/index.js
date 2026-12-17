@@ -538,6 +538,12 @@ const handleCloudflare = async (request, env) => {
   }
 };
 
+export function adminAccessFailure(request, env) {
+  if (!adminAuthConfigured(env)) return adminNotConfiguredResponse();
+  if (!adminAuthorized(request, env)) return unauthorizedResponse();
+  return null;
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -566,8 +572,8 @@ export default {
     if (shouldRedirect) return Response.redirect(url.toString(), 301);
 
     if (isAdminPath(url.pathname)) {
-      if (!adminAuthConfigured(env)) return adminNotConfiguredResponse();
-      if (!adminAuthorized(request, env)) return unauthorizedResponse();
+      const denied = adminAccessFailure(request, env);
+      if (denied) return denied;
       if (url.pathname === "/admin/api/search-console") return handleSearchConsole(request, env, ctx);
       if (url.pathname === "/admin/api/ga4") return handleGa4(request, env, ctx);
       if (url.pathname === "/admin/api/cloudflare") return handleCloudflare(request, env);

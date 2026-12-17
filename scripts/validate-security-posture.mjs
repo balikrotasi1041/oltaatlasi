@@ -19,6 +19,10 @@ expect(contactRateLimit?.simple?.limit === 30 && contactRateLimit?.simple?.perio
 expect(weatherRateLimit?.namespace_id !== suspiciousRateLimit?.namespace_id, "Rate limit binding namespace kimlikleri birbirinden farklı olmalıdır.");
 expect(contactRateLimit?.namespace_id !== suspiciousRateLimit?.namespace_id && contactRateLimit?.namespace_id !== weatherRateLimit?.namespace_id, "İletişim rate limit binding namespace kimliği ayrı olmalıdır.");
 
+const adminRateLimit = rateLimits.get("ADMIN_RATE_LIMITER");
+expect(adminRateLimit?.simple?.limit === 60 && adminRateLimit?.simple?.period === 60, "Yönetim erişimi için ayrı istek sınırı gerekli.");
+expect(new Set([...rateLimits.values()].map((item) => item.namespace_id)).size === rateLimits.size, "Hız sınırı sayaçları bağımsız olmalıdır.");
+
 const gate = readFileSync("worker/security-gate.js", "utf8");
 expect(gate.includes("decodeURIComponent"), "Security gate encoded probe normalizasyonunu korumalıdır.");
 expect(gate.includes('request.method === "TRACE"'), "Security gate TRACE isteklerini reddetmelidir.");
@@ -74,7 +78,7 @@ const robotsGenerator = readFileSync("scripts/generate-robots.mjs", "utf8");
 for (const blockedPath of ["/admin/", "/api/", "/__deploy/", "/data/weather-official-audit.json"]) {
   expect(robotsGenerator.includes(`Disallow: ${blockedPath}`), `robots.txt üreticisi yardımcı yolu taramaya kapatmalıdır: ${blockedPath}`);
 }
-for (const crawler of ["SemrushBot", "DotBot"]) {
+for (const crawler of ["SemrushBot", "DotBot", "RiverBot"]) {
   expect(robotsGenerator.includes(`User-agent: ${crawler}`), `${crawler} özel robots politikası bulunmalıdır.`);
 }
 expect(!robotsGenerator.includes("OAI-SearchBot\nDisallow: /"), "OAI-SearchBot genel keşif politikasında yanlışlıkla engellenmemelidir.");
