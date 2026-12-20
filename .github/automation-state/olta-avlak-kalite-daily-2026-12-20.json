@@ -1,0 +1,176 @@
+{
+  "program": "istanbul-radius-quality-v2",
+  "date": "2026-12-20",
+  "timezone": "Europe/Istanbul",
+  "baselineFile": ".github/automation-state/olta-growth-baseline-2026-12-20.json",
+  "baselineMainSha": "87631a3b55678f53b2e7d4886cc8c21d0a83b289",
+  "startingLiveSha": "87631a3b55678f53b2e7d4886cc8c21d0a83b289",
+  "scopePhase": "Türkiye",
+  "searchRadiusKm": 760,
+  "istanbulExhaustedEvidence": "760 km kapsam korunuyor. Şamlı güncel erişim belirsiz; Bakı Gölü mevcut Balıklı Göl kaydı, tekrar üretilmedi. Kırköy ve Temelli yeni ve birbirinden farklı; ABB tür örneklemesi ile belediye kullanım kanıtı eşleşti.",
+  "indexReleaseCap": 2,
+  "newRouteSlugs": [
+    "ankara-kizilcahamam-kirkoy-goleti",
+    "ankara-sincan-temelli-goleti"
+  ],
+  "promotionSlugs": [
+    "ulusal-ankara-akyar-baraj-golu",
+    "ulusal-ankara-camlidere-baraj-golu",
+    "ulusal-ankara-kesikkopru-baraj-golu"
+  ],
+  "indexReleaseSlugs": [
+    "ankara-kizilcahamam-kirkoy-goleti",
+    "ankara-sincan-temelli-goleti"
+  ],
+  "maintenanceOnlySlugs": [],
+  "eligibleReviewedSlugs": [
+    "ulusal-ankara-akyar-baraj-golu",
+    "ulusal-ankara-camlidere-baraj-golu",
+    "ulusal-ankara-kesikkopru-baraj-golu"
+  ],
+  "candidateQueue": ".github/automation-state/olta-avlak-candidates-2026-12-20.json",
+  "catchup": {
+    "newPagesOutstandingAtStart": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 2,
+      "2026-12-08": 2,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-11": 2,
+      "2026-12-18": 2,
+      "2026-12-19": 2
+    },
+    "dailyTargetSlugs": [
+      "ankara-kizilcahamam-kirkoy-goleti",
+      "ankara-sincan-temelli-goleti"
+    ],
+    "plannedCatchup": [],
+    "completedCatchup": [],
+    "newPagesOutstandingAfterPublication": {
+      "2026-11-28": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 2,
+      "2026-12-08": 2,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-11": 2,
+      "2026-12-18": 2,
+      "2026-12-19": 2
+    },
+    "reason": "Önceki 24 açık ve 18–19 Aralık dört yeni sayfa açığı korunur."
+  },
+  "decisions": [
+    {
+      "slug": "ankara-kizilcahamam-kirkoy-goleti",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 320.041,
+      "identityAndSpecies": "Ankara Büyükşehir Belediyesi 2021 saha örneklemesinde pullu sazan kaydedildi. Kızılcahamam Belediyesi 2025 ve 2026 yıllarında aynı gölette sportif olta etkinliğini belgeledi.",
+      "access": "Kırköy Mahallesi genel ziyaretçi yaklaşımından, yerel olarak izin verilen açık kıyıya yönelin. Tarım parseli, set ve tesis sahası hariçtir.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri; yerel park kuralları, dönem, boy, miktar ve takım sınırları geçerlidir. Yalnız izinli kıyıda avlanın.",
+      "sources": [
+        "https://s.ankara.bel.tr/files/2024/02/22/856f8c1a4b9ea4e6531331103fc36d08.pdf#page=164",
+        "https://kizilcahamam.bel.tr/icerikdetayi/Kirkoy-Goletinde-Dostluk-Rekabet-ve-Cevre-Bilinci-Bir-Arada/2060",
+        "https://webdosya.csb.gov.tr/db/ced/editordosya/Ankara2015.pdf#page=51",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "ankara-sincan-temelli-goleti",
+      "baselineGrade": null,
+      "finalGrade": "C+",
+      "previousIndexing": null,
+      "publishedIndexing": "index",
+      "distanceKmFromIstanbulCenter": 320.251,
+      "identityAndSpecies": "ABB 2021 örneklemesinde aynalı sazan kaydı bulunur. Sincan Temelli rekreasyon alanının 2026 belediye plan kararında balık tutma kullanımına yer verilmektedir.",
+      "access": "İstiklal Mahallesi, Temelli göletinin kamusal rekreasyon alanı yaklaşımı. Kapalı ve güvenlikli bölüm, karayolu geçişi ve düzenleme alanları hariçtir.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri; yerel park kuralları, dönem, boy, miktar ve takım sınırları geçerlidir. Yalnız izinli kıyıda avlanın.",
+      "sources": [
+        "https://s.ankara.bel.tr/files/2024/02/22/856f8c1a4b9ea4e6531331103fc36d08.pdf#page=201",
+        "https://s.ankara.bel.tr/s3/abb/2026/10/23/ba072136-eebb-4475-af87-d2f8918d359e.pdf#page=56",
+        "https://www.yeniankara.com.tr/amp/sincan/ankaranin-sincan-ilcesinde-yer-alan-temelli-goletine-nasil-gidilir-ve-neler-yapilir-130358",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "ulusal-ankara-akyar-baraj-golu",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 306.831,
+      "identityAndSpecies": "Akyar Barajı: 12 Ağustos 2022 pullu sazan ve turna tür kaydı. Geçmiş kayıt güncel stok garantisi değildir.",
+      "access": "İçme suyu havzası, özel koruma sınırı ve izinli kıyı ayrıca doğrulanmalı. Kamusal olta kıyısı teyit edilmeden av planı yapılmamalıdır.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri; yerel kısıtlar, işletme ve koruma alanları ayrıca teyit edilmelidir.",
+      "sources": [
+        "https://s.ankara.bel.tr/files/2024/02/22/856f8c1a4b9ea4e6531331103fc36d08.pdf#page=145",
+        "https://ankara.tarimorman.gov.tr/Haber/185/Kizilcahamam-Ve-Camlidere-Goletlerine-Yeni-Kontrol-Teknesi",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "ulusal-ankara-camlidere-baraj-golu",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 291.333,
+      "identityAndSpecies": "Çamlıdere Barajı: 11 Temmuz 2023 turna ve tatlı su levreği kaydı; koordinat etiketleri ters olduğundan mevcut genel pin korunur. Geçmiş kayıt güncel stok garantisi değildir.",
+      "access": "İçme suyu koruma planına göre izinli kıyı ve koruma kuşağı ayrıca teyit edilmeli. Kamusal olta kıyısı teyit edilmeden av planı yapılmamalıdır.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri; yerel kısıtlar, işletme ve koruma alanları ayrıca teyit edilmelidir.",
+      "sources": [
+        "https://s.ankara.bel.tr/files/2024/02/22/856f8c1a4b9ea4e6531331103fc36d08.pdf#page=74",
+        "https://www.tarimorman.gov.tr/SYGM/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=182",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    },
+    {
+      "slug": "ulusal-ankara-kesikkopru-baraj-golu",
+      "baselineGrade": "D",
+      "finalGrade": "C",
+      "previousIndexing": "noindex",
+      "publishedIndexing": "hold",
+      "distanceKmFromIstanbulCenter": 424.076,
+      "identityAndSpecies": "Kesikköprü Barajı: 15 Haziran 2021 sazan ve turna tür kaydı. Geçmiş kayıt güncel stok garantisi değildir.",
+      "access": "İşletme, yerel kısıtlar ve kamusal olta kıyısı doğrulanmadı. Kamusal olta kıyısı teyit edilmeden av planı yapılmamalıdır.",
+      "law": "6/2 ve 2025/12 ile 2026/26 değişiklikleri; yerel kısıtlar, işletme ve koruma alanları ayrıca teyit edilmelidir.",
+      "sources": [
+        "https://s.ankara.bel.tr/files/2024/02/22/856f8c1a4b9ea4e6531331103fc36d08.pdf#page=45",
+        "https://ankara.tarimorman.gov.tr/Haber/462/Ankara-Goletleri-Milyonlarca-Yavru-Sazanla-Bereketleniyor",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ]
+    }
+  ],
+  "publication": {
+    "verified": false,
+    "productionStatus": "pending",
+    "newRoutesPublished": 0,
+    "actualConfidencePromotions": 0,
+    "existingRoutesReleased": 0,
+    "indexReleases": 0,
+    "pages": []
+  }
+}
