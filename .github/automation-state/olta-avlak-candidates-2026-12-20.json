@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-20",
+  "center": {
+    "lat": 41.0082,
+    "lng": 28.9784
+  },
+  "previousRadiusKm": 760,
+  "currentRadiusKm": 760,
+  "dailyNewResearchRadiusKm": 320.251,
+  "phase": "Türkiye",
+  "coverage": "760 km kapsam korunuyor. Şamlı güncel erişim belirsiz; Bakı Gölü mevcut Balıklı Göl kaydı, tekrar üretilmedi. Kırköy ve Temelli yeni ve birbirinden farklı; ABB tür örneklemesi ile belediye kullanım kanıtı eşleşti.",
+  "newRouteQueue": [
+    {
+      "slug": "ankara-kizilcahamam-kirkoy-goleti",
+      "name": "Kırköy Göleti",
+      "distanceKmFromIstanbulCenter": 320.041,
+      "grade": "C+",
+      "plannedIndexing": "index",
+      "sources": [
+        "https://s.ankara.bel.tr/files/2024/02/22/856f8c1a4b9ea4e6531331103fc36d08.pdf#page=164",
+        "https://kizilcahamam.bel.tr/icerikdetayi/Kirkoy-Goletinde-Dostluk-Rekabet-ve-Cevre-Bilinci-Bir-Arada/2060",
+        "https://webdosya.csb.gov.tr/db/ced/editordosya/Ankara2015.pdf#page=51",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ],
+      "decision": "ready_for_pr",
+      "liveVerified": false
+    },
+    {
+      "slug": "ankara-sincan-temelli-goleti",
+      "name": "Temelli Göleti",
+      "distanceKmFromIstanbulCenter": 320.251,
+      "grade": "C+",
+      "plannedIndexing": "index",
+      "sources": [
+        "https://s.ankara.bel.tr/files/2024/02/22/856f8c1a4b9ea4e6531331103fc36d08.pdf#page=201",
+        "https://s.ankara.bel.tr/s3/abb/2026/10/23/ba072136-eebb-4475-af87-d2f8918d359e.pdf#page=56",
+        "https://www.yeniankara.com.tr/amp/sincan/ankaranin-sincan-ilcesinde-yer-alan-temelli-goletine-nasil-gidilir-ve-neler-yapilir-130358",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ],
+      "decision": "ready_for_pr",
+      "liveVerified": false
+    }
+  ],
+  "promotionQueue": [
+    {
+      "slug": "ulusal-ankara-akyar-baraj-golu",
+      "before": "D",
+      "after": "C",
+      "indexing": "hold",
+      "decision": "promotion_ready_hold",
+      "sources": [
+        "https://s.ankara.bel.tr/files/2024/02/22/856f8c1a4b9ea4e6531331103fc36d08.pdf#page=145",
+        "https://ankara.tarimorman.gov.tr/Haber/185/Kizilcahamam-Ve-Camlidere-Goletlerine-Yeni-Kontrol-Teknesi",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ],
+      "liveVerified": false
+    },
+    {
+      "slug": "ulusal-ankara-camlidere-baraj-golu",
+      "before": "D",
+      "after": "C",
+      "indexing": "hold",
+      "decision": "promotion_ready_hold",
+      "sources": [
+        "https://s.ankara.bel.tr/files/2024/02/22/856f8c1a4b9ea4e6531331103fc36d08.pdf#page=74",
+        "https://www.tarimorman.gov.tr/SYGM/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=182",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ],
+      "liveVerified": false
+    },
+    {
+      "slug": "ulusal-ankara-kesikkopru-baraj-golu",
+      "before": "D",
+      "after": "C",
+      "indexing": "hold",
+      "decision": "promotion_ready_hold",
+      "sources": [
+        "https://s.ankara.bel.tr/files/2024/02/22/856f8c1a4b9ea4e6531331103fc36d08.pdf#page=45",
+        "https://ankara.tarimorman.gov.tr/Haber/462/Ankara-Goletleri-Milyonlarca-Yavru-Sazanla-Bereketleniyor",
+        "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-4.htm",
+        "https://rize.tarimorman.gov.tr/Duyuru/311/",
+        "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=361"
+      ],
+      "liveVerified": false
+    }
+  ],
+  "indexReleaseQueue": {
+    "cap": 2,
+    "planned": [
+      "ankara-kizilcahamam-kirkoy-goleti",
+      "ankara-sincan-temelli-goleti"
+    ],
+    "status": "Pazar ortak 2/2 kota yeni sayfalara ayrıldı."
+  },
+  "publication": {
+    "verified": false,
+    "productionStatus": "pending",
+    "newRoutesPublished": 0,
+    "actualConfidencePromotions": 0,
+    "existingRoutesReleased": 0,
+    "indexReleases": 0,
+    "pages": []
+  }
+}
