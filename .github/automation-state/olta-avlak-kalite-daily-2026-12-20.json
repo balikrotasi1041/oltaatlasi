@@ -165,12 +165,69 @@
     }
   ],
   "publication": {
-    "verified": false,
-    "productionStatus": "pending",
-    "newRoutesPublished": 0,
-    "actualConfidencePromotions": 0,
+    "verified": true,
+    "productionStatus": "success",
+    "newRoutesPublished": 2,
+    "actualConfidencePromotions": 3,
     "existingRoutesReleased": 0,
-    "indexReleases": 0,
-    "pages": []
+    "indexReleases": 2,
+    "mergedMainSha": "ec3b49e09ec0a38f1b6aba2d47106dcf59aaed29",
+    "liveSha": "ec3b49e09ec0a38f1b6aba2d47106dcf59aaed29",
+    "pr": "https://github.com/balikrotasi1041/oltaatlasi/pull/253",
+    "ciRunId": 50604758805,
+    "productionRunId": 50604919864,
+    "verifiedAt": "2026-12-20T12:02:59+03:00",
+    "pages": [
+      {
+        "slug": "ankara-kizilcahamam-kirkoy-goleti",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-kizilcahamam-kirkoy-goleti/",
+        "inSitemap": true,
+        "liveSha": "ec3b49e09ec0a38f1b6aba2d47106dcf59aaed29",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "ankara-sincan-temelli-goleti",
+        "status": 200,
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "indexing": "index",
+        "canonical": "https://oltaatlasi.com/meralar/ankara-sincan-temelli-goleti/",
+        "inSitemap": true,
+        "liveSha": "ec3b49e09ec0a38f1b6aba2d47106dcf59aaed29",
+        "qualityGrade": "C+"
+      },
+      {
+        "slug": "ulusal-ankara-akyar-baraj-golu",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ulusal-ankara-akyar-baraj-golu/",
+        "inSitemap": false,
+        "liveSha": "ec3b49e09ec0a38f1b6aba2d47106dcf59aaed29",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ulusal-ankara-camlidere-baraj-golu",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ulusal-ankara-camlidere-baraj-golu/",
+        "inSitemap": false,
+        "liveSha": "ec3b49e09ec0a38f1b6aba2d47106dcf59aaed29",
+        "qualityGrade": "C"
+      },
+      {
+        "slug": "ulusal-ankara-kesikkopru-baraj-golu",
+        "status": 200,
+        "robots": "noindex,follow",
+        "indexing": "noindex",
+        "canonical": "https://oltaatlasi.com/meralar/ulusal-ankara-kesikkopru-baraj-golu/",
+        "inSitemap": false,
+        "liveSha": "ec3b49e09ec0a38f1b6aba2d47106dcf59aaed29",
+        "qualityGrade": "C"
+      }
+    ]
   }
 }
